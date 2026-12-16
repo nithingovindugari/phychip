@@ -1,0 +1,493 @@
+model,split,task,closed_first_pass,blind_first_pass
+distill-sft SFT,Dev-46,v9-bandgap-0008-b42b15216a,,
+distill-sft SFT,Dev-46,v9-bandgap-0010-9b3879c636,1,1
+distill-sft SFT,Dev-46,v9-boost-0001-f5022881a6,,2
+distill-sft SFT,Dev-46,v9-boost-0001-21f0cff0a5,1,1
+distill-sft SFT,Dev-46,v9-bridge-ina-0000-7e154b56da,1,1
+distill-sft SFT,Dev-46,v9-bridge-ina-0003-5a98077abe,1,1
+distill-sft SFT,Dev-46,v9-buck-0000-7eca96d973,1,2
+distill-sft SFT,Dev-46,v9-buck-0000-a51e1bdae1,,1
+distill-sft SFT,Dev-46,v9-buffer-0001-1de3f3a7ac,1,1
+distill-sft SFT,Dev-46,v9-buffer-0000-7c04ff89c4,1,1
+distill-sft SFT,Dev-46,v9-cs-stage-0001-029bebfddd,,1
+distill-sft SFT,Dev-46,v9-cs-stage-0000-7af3e734f0,,1
+distill-sft SFT,Dev-46,v9-current-mirror-0000-6367a8824c,1,1
+distill-sft SFT,Dev-46,v9-current-mirror-0001-2b2414b3c1,1,1
+distill-sft SFT,Dev-46,v9-current-sense-0002-973de72288,,2
+distill-sft SFT,Dev-46,v9-current-sense-0000-a5d9386e77,,3
+distill-sft SFT,Dev-46,v9-diff-amp-0003-cac945df46,,
+distill-sft SFT,Dev-46,v9-diff-amp-0001-c9dc9a32b7,,3
+distill-sft SFT,Dev-46,v9-diff-pair-0011-bf5e70c96d,,
+distill-sft SFT,Dev-46,v9-diff-pair-0000-85081717e1,,
+distill-sft SFT,Dev-46,v9-differentiator-0000-e78a6385e9,1,1
+distill-sft SFT,Dev-46,v9-differentiator-0001-a950214320,1,1
+distill-sft SFT,Dev-46,v9-gain-trim-0000-9458931eff,,1
+distill-sft SFT,Dev-46,v9-gain-trim-0004-57c54e4860,,1
+distill-sft SFT,Dev-46,v9-h-bridge-0000-36624c616b,1,1
+distill-sft SFT,Dev-46,v9-h-bridge-0003-b4ce9e4409,1,1
+distill-sft SFT,Dev-46,v9-ina-0001-4c674264f0,1,1
+distill-sft SFT,Dev-46,v9-ina-0009-1a722a453c,1,1
+distill-sft SFT,Dev-46,v9-integrator-0000-200fbc3a0e,1,1
+distill-sft SFT,Dev-46,v9-integrator-0011-1073568672,1,1
+distill-sft SFT,Dev-46,v9-inv-amp-0000-d3a481456a,1,1
+distill-sft SFT,Dev-46,v9-inv-amp-0000-eb4d3b48f3,1,1
+distill-sft SFT,Dev-46,v9-ldo-0000-16d33a149c,,
+distill-sft SFT,Dev-46,v9-ldo-0000-fd9f94e3ad,,
+distill-sft SFT,Dev-46,v9-level-shift-0015-482166f8af,,
+distill-sft SFT,Dev-46,v9-level-shift-0010-8f5b918e6b,,
+distill-sft SFT,Dev-46,v9-noninv-amp-0013-89cc3c3e60,1,1
+distill-sft SFT,Dev-46,v9-noninv-amp-0003-9e20d84b49,1,1
+distill-sft SFT,Dev-46,v9-sallen-key-0001-cada0c5500,1,1
+distill-sft SFT,Dev-46,v9-sallen-key-0000-92641487c4,1,1
+distill-sft SFT,Dev-46,v9-schmitt-0003-f698aa0341,,
+distill-sft SFT,Dev-46,v9-schmitt-0000-750a58c654,1,1
+distill-sft SFT,Dev-46,v9-summing-amp-0000-b2952d7455,1,1
+distill-sft SFT,Dev-46,v9-summing-amp-0005-abe4ea5856,1,1
+distill-sft SFT,Dev-46,v9-tia-0009-d616c5ecc0,1,1
+distill-sft SFT,Dev-46,v9-tia-0003-5a7efdd2d9,1,1
+distill-sft SFT,Familiar-200,v9-buck-0000-b29c51a0d3,1,2
+distill-sft SFT,Familiar-200,v9-buffer-0000-0f4c5a151c,1,1
+distill-sft SFT,Familiar-200,v9-current-mirror-0000-43eaf6d555,1,2
+distill-sft SFT,Familiar-200,v9-current-sense-0000-aac4489877,,3
+distill-sft SFT,Familiar-200,v9-differentiator-0000-ef427bc22f,1,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0001-74e011088f,1,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0002-a3c97d2c31,1,1
+distill-sft SFT,Familiar-200,v9-buck-0002-61fa284436,1,2
+distill-sft SFT,Familiar-200,v9-cs-stage-0002-7f34a36e94,,
+distill-sft SFT,Familiar-200,v9-current-mirror-0002-e7528ac081,2,2
+distill-sft SFT,Familiar-200,v9-current-sense-0001-c80edbf4f9,,1
+distill-sft SFT,Familiar-200,v9-diff-amp-0002-a52e1481f4,,1
+distill-sft SFT,Familiar-200,v9-diff-pair-0001-cc3835dee8,1,
+distill-sft SFT,Familiar-200,v9-diff-pair-0002-c3672209f1,3,
+distill-sft SFT,Familiar-200,v9-differentiator-0001-e8c0b9e7a7,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0002-6ede74bd0c,1,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0002-a85b5a01ab,,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0000-f62474da8e,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0001-913bd98950,1,1
+distill-sft SFT,Familiar-200,v9-ina-0000-82fac786c7,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0001-208d7bed49,1,1
+distill-sft SFT,Familiar-200,v9-inv-amp-0001-81185c8ef0,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0001-002f492bfc,,
+distill-sft SFT,Familiar-200,v9-level-shift-0000-68fd412174,,
+distill-sft SFT,Familiar-200,v9-level-shift-0001-6a5d6fbccf,,
+distill-sft SFT,Familiar-200,v9-noninv-amp-0001-114d86620a,1,1
+distill-sft SFT,Familiar-200,v9-sallen-key-0001-7bee90e9c2,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0000-9a9932a05f,,3
+distill-sft SFT,Familiar-200,v9-summing-amp-0001-cfcabd9d93,1,1
+distill-sft SFT,Familiar-200,v9-tia-0000-1dd7cde3a4,1,1
+distill-sft SFT,Familiar-200,v9-tia-0001-04504bb7f3,1,1
+distill-sft SFT,Familiar-200,v9-bandgap-0006-18cc7398d3,,
+distill-sft SFT,Familiar-200,v9-buck-0003-d9651cbc1a,1,1
+distill-sft SFT,Familiar-200,v9-buffer-0003-edc6dfb01c,1,1
+distill-sft SFT,Familiar-200,v9-buffer-0004-e1749ee124,1,1
+distill-sft SFT,Familiar-200,v9-cs-stage-0003-e8f2d1640f,1,1
+distill-sft SFT,Familiar-200,v9-current-mirror-0003-aa4e366f78,2,2
+distill-sft SFT,Familiar-200,v9-current-sense-0003-382f1cbc4e,1,2
+distill-sft SFT,Familiar-200,v9-current-sense-0004-c75914b5fd,,
+distill-sft SFT,Familiar-200,v9-diff-pair-0003-3270da1db3,2,
+distill-sft SFT,Familiar-200,v9-differentiator-0003-ed89dc19c3,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0004-a30557457d,1,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0003-abe3ab5627,,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0002-02114f4c20,,2
+distill-sft SFT,Familiar-200,v9-ina-0003-b54e7f817e,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0002-d113e628fd,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0003-2943f988ad,1,1
+distill-sft SFT,Familiar-200,v9-inv-amp-0002-964447fbda,1,1
+distill-sft SFT,Familiar-200,v9-inv-amp-0003-78008094fb,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0002-abd2941df0,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0003-6821c2d25e,,2
+distill-sft SFT,Familiar-200,v9-sallen-key-0002-b6ad322c49,1,1
+distill-sft SFT,Familiar-200,v9-sallen-key-0003-7613664077,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0002-b3e4d7dd9f,1,2
+distill-sft SFT,Familiar-200,v9-summing-amp-0002-f69a0d8577,1,1
+distill-sft SFT,Familiar-200,v9-summing-amp-0003-fe59942a72,1,1
+distill-sft SFT,Familiar-200,v9-tia-0002-b450d0f68a,1,1
+distill-sft SFT,Familiar-200,v9-bandgap-0007-8acd1fe3fe,,
+distill-sft SFT,Familiar-200,v9-boost-0007-f927188608,1,2
+distill-sft SFT,Familiar-200,v9-bridge-ina-0006-d39755f88d,1,1
+distill-sft SFT,Familiar-200,v9-current-sense-0006-e5c306bde8,2,
+distill-sft SFT,Familiar-200,v9-differentiator-0005-5d69f51701,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0006-f788554df7,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0004-0e1c6e113b,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0005-fc7d2c21f5,1,1
+distill-sft SFT,Familiar-200,v9-ina-0005-de273651fc,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0004-84c4d2f51b,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0005-4894265c20,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0004-79dda1243a,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0005-175f8c7be9,,
+distill-sft SFT,Familiar-200,v9-noninv-amp-0005-e5f47def2f,1,1
+distill-sft SFT,Familiar-200,v9-sallen-key-0004-84aa5edac3,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0004-e2fac06b02,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0005-6f95dfd1f7,2,2
+distill-sft SFT,Familiar-200,v9-tia-0005-25c0078ea8,1,1
+distill-sft SFT,Familiar-200,v9-boost-0011-e2ddb1a34b,,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0008-c3ff2209ff,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0007-e29b60cb3f,1,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0007-86288afebd,,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0008-2eadfbd164,2,2
+distill-sft SFT,Familiar-200,v9-ina-0007-3dfbf8ff43,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0006-6c5e46a151,,2
+distill-sft SFT,Familiar-200,v9-ldo-0007-9d5e47818b,1,1
+distill-sft SFT,Familiar-200,v9-noninv-amp-0006-79ba58d2ac,1,1
+distill-sft SFT,Familiar-200,v9-noninv-amp-0007-568e72341b,1,1
+distill-sft SFT,Familiar-200,v9-sallen-key-0006-9a369c22b5,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0006-19328caf06,,
+distill-sft SFT,Familiar-200,v9-tia-0006-34d9eb9375,1,1
+distill-sft SFT,Familiar-200,v9-tia-0007-07beb6d2cd,1,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0010-0591eecd42,1,1
+distill-sft SFT,Familiar-200,v9-buck-0010-0d6bc21242,1,2
+distill-sft SFT,Familiar-200,v9-buffer-0010-b09a9f44f5,1,1
+distill-sft SFT,Familiar-200,v9-current-sense-0010-5c1d66f4f5,,3
+distill-sft SFT,Familiar-200,v9-diff-pair-0010-4864ce7909,,1
+distill-sft SFT,Familiar-200,v9-differentiator-0009-1ec2c1e114,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0010-784d81d58f,1,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0009-cc67c43d25,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0008-2153071e14,,
+distill-sft SFT,Familiar-200,v9-h-bridge-0009-cead9fc763,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0008-01e39bb1ff,,
+distill-sft SFT,Familiar-200,v9-noninv-amp-0009-59c8ad6644,1,1
+distill-sft SFT,Familiar-200,v9-summing-amp-0009-699e81c223,1,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0011-f80a063339,1,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0013-c6ef0fb20b,1,2
+distill-sft SFT,Familiar-200,v9-buck-0011-2c6ec91446,1,
+distill-sft SFT,Familiar-200,v9-buffer-0011-39a15a6ee9,1,1
+distill-sft SFT,Familiar-200,v9-buffer-0012-ac1367fcbf,1,1
+distill-sft SFT,Familiar-200,v9-buffer-0013-14e28227fe,1,1
+distill-sft SFT,Familiar-200,v9-cs-stage-0012-7e71a4b914,,
+distill-sft SFT,Familiar-200,v9-cs-stage-0013-99e15158c9,,
+distill-sft SFT,Familiar-200,v9-current-sense-0011-04b8655e45,,2
+distill-sft SFT,Familiar-200,v9-current-sense-0012-d23cfa97a3,,1
+distill-sft SFT,Familiar-200,v9-current-sense-0013-05dd530a12,,
+distill-sft SFT,Familiar-200,v9-diff-pair-0012-8d5d6e7703,,
+distill-sft SFT,Familiar-200,v9-differentiator-0011-b5e6bb8777,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0012-b58e676c52,1,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0011-44f5f41d77,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0011-93f2e9fc1d,1,2
+distill-sft SFT,Familiar-200,v9-ina-0011-9a3da5db5c,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0010-b0872ad166,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0010-0c75742b6c,,
+distill-sft SFT,Familiar-200,v9-sallen-key-0010-49cdfd83a2,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0010-e8c7e56715,1,3
+distill-sft SFT,Familiar-200,v9-tia-0010-d4fc78fcbf,1,1
+distill-sft SFT,Familiar-200,v9-tia-0011-7259ed0d34,1,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0014-e44c10f28b,1,1
+distill-sft SFT,Familiar-200,v9-buffer-0014-9389f77457,1,1
+distill-sft SFT,Familiar-200,v9-buffer-0015-fabfc72682,1,1
+distill-sft SFT,Familiar-200,v9-cs-stage-0014-8384404282,1,
+distill-sft SFT,Familiar-200,v9-current-mirror-0015-4a5da5ea0b,1,2
+distill-sft SFT,Familiar-200,v9-current-sense-0014-7fa609a3f7,,3
+distill-sft SFT,Familiar-200,v9-current-sense-0015-d01fc3bb36,,1
+distill-sft SFT,Familiar-200,v9-diff-amp-0014-943a93c476,1,1
+distill-sft SFT,Familiar-200,v9-diff-pair-0015-837f26bf17,,
+distill-sft SFT,Familiar-200,v9-differentiator-0013-f348582e3d,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0014-b795510f0b,1,1
+distill-sft SFT,Familiar-200,v9-differentiator-0015-db95fef599,1,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0014-83cae958e6,1,2
+distill-sft SFT,Familiar-200,v9-h-bridge-0012-0fced2ba3b,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0013-0e1de8b446,1,2
+distill-sft SFT,Familiar-200,v9-ina-0012-14e13bfc7f,,
+distill-sft SFT,Familiar-200,v9-ina-0013-71afda2ff6,1,1
+distill-sft SFT,Familiar-200,v9-ina-0014-2a1095ea28,,2
+distill-sft SFT,Familiar-200,v9-integrator-0012-938e44febb,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0013-94be2e8176,1,1
+distill-sft SFT,Familiar-200,v9-inv-amp-0012-bc1628a3f1,,
+distill-sft SFT,Familiar-200,v9-inv-amp-0013-05d9e0d1df,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0012-3cb79df44b,,
+distill-sft SFT,Familiar-200,v9-ldo-0013-25c0c3d380,,
+distill-sft SFT,Familiar-200,v9-sallen-key-0013-9a2687205d,1,1
+distill-sft SFT,Familiar-200,v9-tia-0012-c4be9db33d,,
+distill-sft SFT,Familiar-200,v9-tia-0013-4cf6a6dd1a,,
+distill-sft SFT,Familiar-200,v9-ina-0015-e29aa15a09,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0014-7b5456cd5a,1,1
+distill-sft SFT,Familiar-200,v9-integrator-0015-47b17dfc02,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0015-d79e2532d3,,1
+distill-sft SFT,Familiar-200,v9-summing-amp-0015-0a2bdedc35,1,1
+distill-sft SFT,Familiar-200,v9-tia-0014-c7a41cf941,1,1
+distill-sft SFT,Familiar-200,v9-tia-0015-7b24534bb1,,
+distill-sft SFT,Familiar-200,v9-bridge-ina-0000-9c2507e54e,1,1
+distill-sft SFT,Familiar-200,v9-bridge-ina-0001-0fd94f9a02,1,1
+distill-sft SFT,Familiar-200,v9-buck-0000-6096295b9c,1,2
+distill-sft SFT,Familiar-200,v9-buffer-0000-7919841d49,1,1
+distill-sft SFT,Familiar-200,v9-buffer-0001-5ad299f014,1,1
+distill-sft SFT,Familiar-200,v9-cs-stage-0000-632206a289,,1
+distill-sft SFT,Familiar-200,v9-cs-stage-0001-6219afacab,,
+distill-sft SFT,Familiar-200,v9-current-mirror-0000-16827c5740,2,2
+distill-sft SFT,Familiar-200,v9-current-mirror-0001-8ad79eae24,1,1
+distill-sft SFT,Familiar-200,v9-current-sense-0000-002e0714fa,2,3
+distill-sft SFT,Familiar-200,v9-current-sense-0001-515bbb720b,1,2
+distill-sft SFT,Familiar-200,v9-diff-amp-0000-cf08d06ffb,,3
+distill-sft SFT,Familiar-200,v9-diff-pair-0000-89a09029cd,1,2
+distill-sft SFT,Familiar-200,v9-differentiator-0000-2636befa25,1,1
+distill-sft SFT,Familiar-200,v9-gain-trim-0000-577c4d0034,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0000-dbb29a1e54,2,2
+distill-sft SFT,Familiar-200,v9-ina-0000-a78ae54388,,2
+distill-sft SFT,Familiar-200,v9-integrator-0000-56ccde5e21,1,1
+distill-sft SFT,Familiar-200,v9-inv-amp-0000-23fc708277,1,1
+distill-sft SFT,Familiar-200,v9-ldo-0000-e838d82b5c,1,2
+distill-sft SFT,Familiar-200,v9-sallen-key-0000-3775e3e992,1,1
+distill-sft SFT,Familiar-200,v9-schmitt-0000-0e3c03c1c9,1,1
+distill-sft SFT,Familiar-200,v9-tia-0000-2738836368,1,1
+distill-sft SFT,Familiar-200,v9-bandgap-0007-5169de582a,,
+distill-sft SFT,Familiar-200,v9-h-bridge-0000-df0e84b302,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0002-a5396af9df,,2
+distill-sft SFT,Familiar-200,v9-h-bridge-0003-bad607d457,,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0005-f77c2e5176,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0007-f35739f57b,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0008-29b9494051,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0013-1c9edd62f8,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0014-cc725c91fd,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0015-cce617f4e8,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0017-4edd2fb831,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0018-1c0220fe63,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0020-3065a17cda,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0024-6ff57c2fd6,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0026-942548fa93,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0028-8a740bbd74,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0030-9b568d7447,1,1
+distill-sft SFT,Familiar-200,v9-h-bridge-0031-7f7f301a26,,1
+distill-sft + repair SFT,Dev-46,v9-bandgap-0008-b42b15216a,,1
+distill-sft + repair SFT,Dev-46,v9-bandgap-0010-9b3879c636,,1
+distill-sft + repair SFT,Dev-46,v9-boost-0001-f5022881a6,1,3
+distill-sft + repair SFT,Dev-46,v9-boost-0001-21f0cff0a5,1,1
+distill-sft + repair SFT,Dev-46,v9-bridge-ina-0000-7e154b56da,1,1
+distill-sft + repair SFT,Dev-46,v9-bridge-ina-0003-5a98077abe,1,1
+distill-sft + repair SFT,Dev-46,v9-buck-0000-7eca96d973,,
+distill-sft + repair SFT,Dev-46,v9-buck-0000-a51e1bdae1,,2
+distill-sft + repair SFT,Dev-46,v9-buffer-0001-1de3f3a7ac,1,1
+distill-sft + repair SFT,Dev-46,v9-buffer-0000-7c04ff89c4,1,1
+distill-sft + repair SFT,Dev-46,v9-cs-stage-0001-029bebfddd,,
+distill-sft + repair SFT,Dev-46,v9-cs-stage-0000-7af3e734f0,,1
+distill-sft + repair SFT,Dev-46,v9-current-mirror-0000-6367a8824c,2,1
+distill-sft + repair SFT,Dev-46,v9-current-mirror-0001-2b2414b3c1,2,1
+distill-sft + repair SFT,Dev-46,v9-current-sense-0002-973de72288,1,2
+distill-sft + repair SFT,Dev-46,v9-current-sense-0000-a5d9386e77,,3
+distill-sft + repair SFT,Dev-46,v9-diff-amp-0003-cac945df46,,2
+distill-sft + repair SFT,Dev-46,v9-diff-amp-0001-c9dc9a32b7,,3
+distill-sft + repair SFT,Dev-46,v9-diff-pair-0011-bf5e70c96d,,
+distill-sft + repair SFT,Dev-46,v9-diff-pair-0000-85081717e1,,
+distill-sft + repair SFT,Dev-46,v9-differentiator-0000-e78a6385e9,1,1
+distill-sft + repair SFT,Dev-46,v9-differentiator-0001-a950214320,1,1
+distill-sft + repair SFT,Dev-46,v9-gain-trim-0000-9458931eff,1,1
+distill-sft + repair SFT,Dev-46,v9-gain-trim-0004-57c54e4860,1,1
+distill-sft + repair SFT,Dev-46,v9-h-bridge-0000-36624c616b,1,1
+distill-sft + repair SFT,Dev-46,v9-h-bridge-0003-b4ce9e4409,1,1
+distill-sft + repair SFT,Dev-46,v9-ina-0001-4c674264f0,1,1
+distill-sft + repair SFT,Dev-46,v9-ina-0009-1a722a453c,1,2
+distill-sft + repair SFT,Dev-46,v9-integrator-0000-200fbc3a0e,1,1
+distill-sft + repair SFT,Dev-46,v9-integrator-0011-1073568672,1,1
+distill-sft + repair SFT,Dev-46,v9-inv-amp-0000-d3a481456a,1,1
+distill-sft + repair SFT,Dev-46,v9-inv-amp-0000-eb4d3b48f3,1,1
+distill-sft + repair SFT,Dev-46,v9-ldo-0000-16d33a149c,,
+distill-sft + repair SFT,Dev-46,v9-ldo-0000-fd9f94e3ad,,
+distill-sft + repair SFT,Dev-46,v9-level-shift-0015-482166f8af,,
+distill-sft + repair SFT,Dev-46,v9-level-shift-0010-8f5b918e6b,,
+distill-sft + repair SFT,Dev-46,v9-noninv-amp-0013-89cc3c3e60,1,1
+distill-sft + repair SFT,Dev-46,v9-noninv-amp-0003-9e20d84b49,1,1
+distill-sft + repair SFT,Dev-46,v9-sallen-key-0001-cada0c5500,1,1
+distill-sft + repair SFT,Dev-46,v9-sallen-key-0000-92641487c4,1,1
+distill-sft + repair SFT,Dev-46,v9-schmitt-0003-f698aa0341,,2
+distill-sft + repair SFT,Dev-46,v9-schmitt-0000-750a58c654,2,3
+distill-sft + repair SFT,Dev-46,v9-summing-amp-0000-b2952d7455,1,1
+distill-sft + repair SFT,Dev-46,v9-summing-amp-0005-abe4ea5856,1,1
+distill-sft + repair SFT,Dev-46,v9-tia-0009-d616c5ecc0,1,1
+distill-sft + repair SFT,Dev-46,v9-tia-0003-5a7efdd2d9,1,1
+distill-sft + repair SFT,Familiar-200,v9-buck-0000-b29c51a0d3,,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0000-0f4c5a151c,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-mirror-0000-43eaf6d555,3,3
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0000-aac4489877,,
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0000-ef427bc22f,1,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0001-74e011088f,1,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0002-a3c97d2c31,1,1
+distill-sft + repair SFT,Familiar-200,v9-buck-0002-61fa284436,,2
+distill-sft + repair SFT,Familiar-200,v9-cs-stage-0002-7f34a36e94,,
+distill-sft + repair SFT,Familiar-200,v9-current-mirror-0002-e7528ac081,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0001-c80edbf4f9,,3
+distill-sft + repair SFT,Familiar-200,v9-diff-amp-0002-a52e1481f4,,1
+distill-sft + repair SFT,Familiar-200,v9-diff-pair-0001-cc3835dee8,1,
+distill-sft + repair SFT,Familiar-200,v9-diff-pair-0002-c3672209f1,,
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0001-e8c0b9e7a7,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0002-6ede74bd0c,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0002-a85b5a01ab,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0000-f62474da8e,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0001-913bd98950,1,2
+distill-sft + repair SFT,Familiar-200,v9-ina-0000-82fac786c7,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0001-208d7bed49,1,1
+distill-sft + repair SFT,Familiar-200,v9-inv-amp-0001-81185c8ef0,1,1
+distill-sft + repair SFT,Familiar-200,v9-ldo-0001-002f492bfc,,
+distill-sft + repair SFT,Familiar-200,v9-level-shift-0000-68fd412174,,
+distill-sft + repair SFT,Familiar-200,v9-level-shift-0001-6a5d6fbccf,,
+distill-sft + repair SFT,Familiar-200,v9-noninv-amp-0001-114d86620a,1,1
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0001-7bee90e9c2,1,1
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0000-9a9932a05f,1,3
+distill-sft + repair SFT,Familiar-200,v9-summing-amp-0001-cfcabd9d93,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0000-1dd7cde3a4,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0001-04504bb7f3,1,1
+distill-sft + repair SFT,Familiar-200,v9-bandgap-0006-18cc7398d3,3,
+distill-sft + repair SFT,Familiar-200,v9-buck-0003-d9651cbc1a,,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0003-edc6dfb01c,1,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0004-e1749ee124,1,1
+distill-sft + repair SFT,Familiar-200,v9-cs-stage-0003-e8f2d1640f,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-mirror-0003-aa4e366f78,1,3
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0003-382f1cbc4e,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0004-c75914b5fd,,
+distill-sft + repair SFT,Familiar-200,v9-diff-pair-0003-3270da1db3,,
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0003-ed89dc19c3,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0004-a30557457d,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0003-abe3ab5627,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0002-02114f4c20,,1
+distill-sft + repair SFT,Familiar-200,v9-ina-0003-b54e7f817e,,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0002-d113e628fd,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0003-2943f988ad,1,1
+distill-sft + repair SFT,Familiar-200,v9-inv-amp-0002-964447fbda,1,1
+distill-sft + repair SFT,Familiar-200,v9-inv-amp-0003-78008094fb,1,1
+distill-sft + repair SFT,Familiar-200,v9-ldo-0002-abd2941df0,1,2
+distill-sft + repair SFT,Familiar-200,v9-ldo-0003-6821c2d25e,1,1
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0002-b6ad322c49,1,1
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0003-7613664077,1,1
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0002-b3e4d7dd9f,1,1
+distill-sft + repair SFT,Familiar-200,v9-summing-amp-0002-f69a0d8577,1,1
+distill-sft + repair SFT,Familiar-200,v9-summing-amp-0003-fe59942a72,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0002-b450d0f68a,1,1
+distill-sft + repair SFT,Familiar-200,v9-bandgap-0007-8acd1fe3fe,1,1
+distill-sft + repair SFT,Familiar-200,v9-boost-0007-f927188608,1,2
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0006-d39755f88d,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0006-e5c306bde8,,
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0005-5d69f51701,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0006-f788554df7,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0004-0e1c6e113b,1,2
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0005-fc7d2c21f5,,1
+distill-sft + repair SFT,Familiar-200,v9-ina-0005-de273651fc,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0004-84c4d2f51b,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0005-4894265c20,1,1
+distill-sft + repair SFT,Familiar-200,v9-ldo-0004-79dda1243a,1,2
+distill-sft + repair SFT,Familiar-200,v9-ldo-0005-175f8c7be9,,
+distill-sft + repair SFT,Familiar-200,v9-noninv-amp-0005-e5f47def2f,1,1
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0004-84aa5edac3,1,1
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0004-e2fac06b02,2,
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0005-6f95dfd1f7,,2
+distill-sft + repair SFT,Familiar-200,v9-tia-0005-25c0078ea8,1,1
+distill-sft + repair SFT,Familiar-200,v9-boost-0011-e2ddb1a34b,,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0008-c3ff2209ff,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0007-e29b60cb3f,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0007-86288afebd,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0008-2eadfbd164,1,1
+distill-sft + repair SFT,Familiar-200,v9-ina-0007-3dfbf8ff43,1,1
+distill-sft + repair SFT,Familiar-200,v9-ldo-0006-6c5e46a151,1,2
+distill-sft + repair SFT,Familiar-200,v9-ldo-0007-9d5e47818b,1,1
+distill-sft + repair SFT,Familiar-200,v9-noninv-amp-0006-79ba58d2ac,1,1
+distill-sft + repair SFT,Familiar-200,v9-noninv-amp-0007-568e72341b,1,1
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0006-9a369c22b5,1,1
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0006-19328caf06,,
+distill-sft + repair SFT,Familiar-200,v9-tia-0006-34d9eb9375,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0007-07beb6d2cd,1,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0010-0591eecd42,1,1
+distill-sft + repair SFT,Familiar-200,v9-buck-0010-0d6bc21242,,
+distill-sft + repair SFT,Familiar-200,v9-buffer-0010-b09a9f44f5,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0010-5c1d66f4f5,,3
+distill-sft + repair SFT,Familiar-200,v9-diff-pair-0010-4864ce7909,,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0009-1ec2c1e114,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0010-784d81d58f,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0009-cc67c43d25,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0008-2153071e14,,
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0009-cead9fc763,1,2
+distill-sft + repair SFT,Familiar-200,v9-ldo-0008-01e39bb1ff,,
+distill-sft + repair SFT,Familiar-200,v9-noninv-amp-0009-59c8ad6644,1,1
+distill-sft + repair SFT,Familiar-200,v9-summing-amp-0009-699e81c223,1,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0011-f80a063339,,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0013-c6ef0fb20b,1,2
+distill-sft + repair SFT,Familiar-200,v9-buck-0011-2c6ec91446,1,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0011-39a15a6ee9,1,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0012-ac1367fcbf,1,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0013-14e28227fe,1,1
+distill-sft + repair SFT,Familiar-200,v9-cs-stage-0012-7e71a4b914,,1
+distill-sft + repair SFT,Familiar-200,v9-cs-stage-0013-99e15158c9,,
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0011-04b8655e45,,3
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0012-d23cfa97a3,,3
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0013-05dd530a12,,
+distill-sft + repair SFT,Familiar-200,v9-diff-pair-0012-8d5d6e7703,,
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0011-b5e6bb8777,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0012-b58e676c52,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0011-44f5f41d77,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0011-93f2e9fc1d,1,2
+distill-sft + repair SFT,Familiar-200,v9-ina-0011-9a3da5db5c,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0010-b0872ad166,1,1
+distill-sft + repair SFT,Familiar-200,v9-ldo-0010-0c75742b6c,,
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0010-49cdfd83a2,1,1
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0010-e8c7e56715,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0010-d4fc78fcbf,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0011-7259ed0d34,1,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0014-e44c10f28b,1,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0014-9389f77457,1,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0015-fabfc72682,1,1
+distill-sft + repair SFT,Familiar-200,v9-cs-stage-0014-8384404282,2,1
+distill-sft + repair SFT,Familiar-200,v9-current-mirror-0015-4a5da5ea0b,2,2
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0014-7fa609a3f7,,
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0015-d01fc3bb36,,2
+distill-sft + repair SFT,Familiar-200,v9-diff-amp-0014-943a93c476,1,1
+distill-sft + repair SFT,Familiar-200,v9-diff-pair-0015-837f26bf17,,
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0013-f348582e3d,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0014-b795510f0b,1,1
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0015-db95fef599,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0014-83cae958e6,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0012-0fced2ba3b,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0013-0e1de8b446,1,1
+distill-sft + repair SFT,Familiar-200,v9-ina-0012-14e13bfc7f,,
+distill-sft + repair SFT,Familiar-200,v9-ina-0013-71afda2ff6,1,1
+distill-sft + repair SFT,Familiar-200,v9-ina-0014-2a1095ea28,,
+distill-sft + repair SFT,Familiar-200,v9-integrator-0012-938e44febb,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0013-94be2e8176,1,1
+distill-sft + repair SFT,Familiar-200,v9-inv-amp-0012-bc1628a3f1,1,1
+distill-sft + repair SFT,Familiar-200,v9-inv-amp-0013-05d9e0d1df,1,1
+distill-sft + repair SFT,Familiar-200,v9-ldo-0012-3cb79df44b,,
+distill-sft + repair SFT,Familiar-200,v9-ldo-0013-25c0c3d380,,
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0013-9a2687205d,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0012-c4be9db33d,,3
+distill-sft + repair SFT,Familiar-200,v9-tia-0013-4cf6a6dd1a,1,1
+distill-sft + repair SFT,Familiar-200,v9-ina-0015-e29aa15a09,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0014-7b5456cd5a,1,1
+distill-sft + repair SFT,Familiar-200,v9-integrator-0015-47b17dfc02,1,1
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0015-d79e2532d3,1,1
+distill-sft + repair SFT,Familiar-200,v9-summing-amp-0015-0a2bdedc35,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0014-c7a41cf941,1,1
+distill-sft + repair SFT,Familiar-200,v9-tia-0015-7b24534bb1,,
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0000-9c2507e54e,1,1
+distill-sft + repair SFT,Familiar-200,v9-bridge-ina-0001-0fd94f9a02,1,1
+distill-sft + repair SFT,Familiar-200,v9-buck-0000-6096295b9c,,2
+distill-sft + repair SFT,Familiar-200,v9-buffer-0000-7919841d49,1,1
+distill-sft + repair SFT,Familiar-200,v9-buffer-0001-5ad299f014,1,1
+distill-sft + repair SFT,Familiar-200,v9-cs-stage-0000-632206a289,,1
+distill-sft + repair SFT,Familiar-200,v9-cs-stage-0001-6219afacab,2,1
+distill-sft + repair SFT,Familiar-200,v9-current-mirror-0000-16827c5740,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-mirror-0001-8ad79eae24,1,1
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0000-002e0714fa,,1
+distill-sft + repair SFT,Familiar-200,v9-current-sense-0001-515bbb720b,1,1
+distill-sft + repair SFT,Familiar-200,v9-diff-amp-0000-cf08d06ffb,,3
+distill-sft + repair SFT,Familiar-200,v9-diff-pair-0000-89a09029cd,1,
+distill-sft + repair SFT,Familiar-200,v9-differentiator-0000-2636befa25,1,1
+distill-sft + repair SFT,Familiar-200,v9-gain-trim-0000-577c4d0034,,
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0000-dbb29a1e54,1,1
+distill-sft + repair SFT,Familiar-200,v9-ina-0000-a78ae54388,1,
+distill-sft + repair SFT,Familiar-200,v9-integrator-0000-56ccde5e21,1,1
+distill-sft + repair SFT,Familiar-200,v9-inv-amp-0000-23fc708277,1,1
+distill-sft + repair SFT,Familiar-200,v9-ldo-0000-e838d82b5c,1,2
+distill-sft + repair SFT,Familiar-200,v9-sallen-key-0000-3775e3e992,1,1
+distill-sft + repair SFT,Familiar-200,v9-schmitt-0000-0e3c03c1c9,1,3
+distill-sft + repair SFT,Familiar-200,v9-tia-0000-2738836368,1,1
+distill-sft + repair SFT,Familiar-200,v9-bandgap-0007-5169de582a,,
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0000-df0e84b302,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0002-a5396af9df,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0003-bad607d457,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0005-f77c2e5176,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0007-f35739f57b,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0008-29b9494051,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0013-1c9edd62f8,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0014-cc725c91fd,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0015-cce617f4e8,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0017-4edd2fb831,1,2
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0018-1c0220fe63,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0020-3065a17cda,1,2
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0024-6ff57c2fd6,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0026-942548fa93,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0028-8a740bbd74,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0030-9b568d7447,1,1
+distill-sft + repair SFT,Familiar-200,v9-h-bridge-0031-7f7f301a26,1,2

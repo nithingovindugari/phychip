@@ -1,0 +1,145 @@
+split,model,family,passed,n,rate,scorer
+multispec-65,Ours SFT,bandgap,0,4,0.0,v15
+multispec-65,Ours SFT,bridge-ina,0,6,0.0,v15
+multispec-65,Ours SFT,buffer,0,5,0.0,v15
+multispec-65,Ours SFT,cs-stage,0,2,0.0,v15
+multispec-65,Ours SFT,current-mirror,0,2,0.0,v15
+multispec-65,Ours SFT,current-sense,0,2,0.0,v15
+multispec-65,Ours SFT,diff-amp,0,4,0.0,v15
+multispec-65,Ours SFT,diff-pair,0,4,0.0,v15
+multispec-65,Ours SFT,differentiator,0,4,0.0,v15
+multispec-65,Ours SFT,gain-trim,0,2,0.0,v15
+multispec-65,Ours SFT,h-bridge,0,3,0.0,v15
+multispec-65,Ours SFT,ina,0,5,0.0,v15
+multispec-65,Ours SFT,integrator,0,2,0.0,v15
+multispec-65,Ours SFT,ldo,0,2,0.0,v15
+multispec-65,Ours SFT,level-shift,0,6,0.0,v15
+multispec-65,Ours SFT,noninv-amp,0,6,0.0,v15
+multispec-65,Ours SFT,sallen-key,1,4,0.25,v15
+multispec-65,Ours SFT,schmitt,0,2,0.0,v15
+multispec-65,"Ours RL, step 75",bandgap,0,4,0.0,v15
+multispec-65,"Ours RL, step 75",bridge-ina,0,6,0.0,v15
+multispec-65,"Ours RL, step 75",buffer,1,5,0.2,v15
+multispec-65,"Ours RL, step 75",cs-stage,0,2,0.0,v15
+multispec-65,"Ours RL, step 75",current-mirror,1,2,0.5,v15
+multispec-65,"Ours RL, step 75",current-sense,0,2,0.0,v15
+multispec-65,"Ours RL, step 75",diff-amp,0,4,0.0,v15
+multispec-65,"Ours RL, step 75",diff-pair,0,4,0.0,v15
+multispec-65,"Ours RL, step 75",differentiator,1,4,0.25,v15
+multispec-65,"Ours RL, step 75",gain-trim,0,2,0.0,v15
+multispec-65,"Ours RL, step 75",h-bridge,0,3,0.0,v15
+multispec-65,"Ours RL, step 75",ina,0,5,0.0,v15
+multispec-65,"Ours RL, step 75",integrator,0,2,0.0,v15
+multispec-65,"Ours RL, step 75",ldo,0,2,0.0,v15
+multispec-65,"Ours RL, step 75",level-shift,0,6,0.0,v15
+multispec-65,"Ours RL, step 75",noninv-amp,1,6,0.16666666666666666,v15
+multispec-65,"Ours RL, step 75",sallen-key,1,4,0.25,v15
+multispec-65,"Ours RL, step 75",schmitt,0,2,0.0,v15
+multispec-65,"Ours RL, step 100",bandgap,0,4,0.0,v15
+multispec-65,"Ours RL, step 100",bridge-ina,0,6,0.0,v15
+multispec-65,"Ours RL, step 100",buffer,1,5,0.2,v15
+multispec-65,"Ours RL, step 100",cs-stage,1,2,0.5,v15
+multispec-65,"Ours RL, step 100",current-mirror,0,2,0.0,v15
+multispec-65,"Ours RL, step 100",current-sense,0,2,0.0,v15
+multispec-65,"Ours RL, step 100",diff-amp,0,4,0.0,v15
+multispec-65,"Ours RL, step 100",diff-pair,0,4,0.0,v15
+multispec-65,"Ours RL, step 100",differentiator,0,4,0.0,v15
+multispec-65,"Ours RL, step 100",gain-trim,0,2,0.0,v15
+multispec-65,"Ours RL, step 100",h-bridge,1,3,0.3333333333333333,v15
+multispec-65,"Ours RL, step 100",ina,0,5,0.0,v15
+multispec-65,"Ours RL, step 100",integrator,0,2,0.0,v15
+multispec-65,"Ours RL, step 100",ldo,0,2,0.0,v15
+multispec-65,"Ours RL, step 100",level-shift,0,6,0.0,v15
+multispec-65,"Ours RL, step 100",noninv-amp,1,6,0.16666666666666666,v15
+multispec-65,"Ours RL, step 100",sallen-key,0,4,0.0,v15
+multispec-65,"Ours RL, step 100",schmitt,0,2,0.0,v15
+multispec-65,Distilled SFT,bandgap,0,4,0.0,v15
+multispec-65,Distilled SFT,bridge-ina,0,6,0.0,v15
+multispec-65,Distilled SFT,buffer,0,5,0.0,v15
+multispec-65,Distilled SFT,cs-stage,0,2,0.0,v15
+multispec-65,Distilled SFT,current-mirror,1,2,0.5,v15
+multispec-65,Distilled SFT,current-sense,1,2,0.5,v15
+multispec-65,Distilled SFT,diff-amp,0,4,0.0,v15
+multispec-65,Distilled SFT,diff-pair,0,4,0.0,v15
+multispec-65,Distilled SFT,differentiator,0,4,0.0,v15
+multispec-65,Distilled SFT,gain-trim,0,2,0.0,v15
+multispec-65,Distilled SFT,h-bridge,0,3,0.0,v15
+multispec-65,Distilled SFT,ina,0,5,0.0,v15
+multispec-65,Distilled SFT,integrator,0,2,0.0,v15
+multispec-65,Distilled SFT,ldo,0,2,0.0,v15
+multispec-65,Distilled SFT,level-shift,2,6,0.3333333333333333,v15
+multispec-65,Distilled SFT,noninv-amp,1,6,0.16666666666666666,v15
+multispec-65,Distilled SFT,sallen-key,2,4,0.5,v15
+multispec-65,Distilled SFT,schmitt,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 75",bandgap,0,4,0.0,v15
+multispec-65,"Distilled + RL, step 75",bridge-ina,0,6,0.0,v15
+multispec-65,"Distilled + RL, step 75",buffer,1,5,0.2,v15
+multispec-65,"Distilled + RL, step 75",cs-stage,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 75",current-mirror,1,2,0.5,v15
+multispec-65,"Distilled + RL, step 75",current-sense,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 75",diff-amp,0,4,0.0,v15
+multispec-65,"Distilled + RL, step 75",diff-pair,0,4,0.0,v15
+multispec-65,"Distilled + RL, step 75",differentiator,1,4,0.25,v15
+multispec-65,"Distilled + RL, step 75",gain-trim,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 75",h-bridge,0,3,0.0,v15
+multispec-65,"Distilled + RL, step 75",ina,0,5,0.0,v15
+multispec-65,"Distilled + RL, step 75",integrator,1,2,0.5,v15
+multispec-65,"Distilled + RL, step 75",ldo,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 75",level-shift,1,6,0.16666666666666666,v15
+multispec-65,"Distilled + RL, step 75",noninv-amp,0,6,0.0,v15
+multispec-65,"Distilled + RL, step 75",sallen-key,1,4,0.25,v15
+multispec-65,"Distilled + RL, step 75",schmitt,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 100",bandgap,0,4,0.0,v15
+multispec-65,"Distilled + RL, step 100",bridge-ina,0,6,0.0,v15
+multispec-65,"Distilled + RL, step 100",buffer,1,5,0.2,v15
+multispec-65,"Distilled + RL, step 100",cs-stage,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 100",current-mirror,1,2,0.5,v15
+multispec-65,"Distilled + RL, step 100",current-sense,1,2,0.5,v15
+multispec-65,"Distilled + RL, step 100",diff-amp,0,4,0.0,v15
+multispec-65,"Distilled + RL, step 100",diff-pair,0,4,0.0,v15
+multispec-65,"Distilled + RL, step 100",differentiator,1,4,0.25,v15
+multispec-65,"Distilled + RL, step 100",gain-trim,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 100",h-bridge,0,3,0.0,v15
+multispec-65,"Distilled + RL, step 100",ina,0,5,0.0,v15
+multispec-65,"Distilled + RL, step 100",integrator,1,2,0.5,v15
+multispec-65,"Distilled + RL, step 100",ldo,0,2,0.0,v15
+multispec-65,"Distilled + RL, step 100",level-shift,0,6,0.0,v15
+multispec-65,"Distilled + RL, step 100",noninv-amp,1,6,0.16666666666666666,v15
+multispec-65,"Distilled + RL, step 100",sallen-key,1,4,0.25,v15
+multispec-65,"Distilled + RL, step 100",schmitt,1,2,0.5,v15
+multispec-65,Frontier C zero-shot,bandgap,1,4,0.25,v15
+multispec-65,Frontier C zero-shot,bridge-ina,0,6,0.0,v15
+multispec-65,Frontier C zero-shot,buffer,3,5,0.6,v15
+multispec-65,Frontier C zero-shot,cs-stage,2,2,1.0,v15
+multispec-65,Frontier C zero-shot,current-mirror,1,2,0.5,v15
+multispec-65,Frontier C zero-shot,current-sense,1,2,0.5,v15
+multispec-65,Frontier C zero-shot,diff-amp,2,4,0.5,v15
+multispec-65,Frontier C zero-shot,diff-pair,2,4,0.5,v15
+multispec-65,Frontier C zero-shot,differentiator,2,4,0.5,v15
+multispec-65,Frontier C zero-shot,gain-trim,0,2,0.0,v15
+multispec-65,Frontier C zero-shot,h-bridge,0,3,0.0,v15
+multispec-65,Frontier C zero-shot,ina,3,5,0.6,v15
+multispec-65,Frontier C zero-shot,integrator,1,2,0.5,v15
+multispec-65,Frontier C zero-shot,ldo,1,2,0.5,v15
+multispec-65,Frontier C zero-shot,level-shift,1,6,0.16666666666666666,v15
+multispec-65,Frontier C zero-shot,noninv-amp,4,6,0.6666666666666666,v15
+multispec-65,Frontier C zero-shot,sallen-key,0,4,0.0,v15
+multispec-65,Frontier C zero-shot,schmitt,1,2,0.5,v15
+multispec-65,Frontier A zero-shot,bandgap,3,4,0.75,v15
+multispec-65,Frontier A zero-shot,bridge-ina,5,6,0.8333333333333334,v15
+multispec-65,Frontier A zero-shot,buffer,5,5,1.0,v15
+multispec-65,Frontier A zero-shot,cs-stage,1,2,0.5,v15
+multispec-65,Frontier A zero-shot,current-mirror,2,2,1.0,v15
+multispec-65,Frontier A zero-shot,current-sense,2,2,1.0,v15
+multispec-65,Frontier A zero-shot,diff-amp,4,4,1.0,v15
+multispec-65,Frontier A zero-shot,diff-pair,4,4,1.0,v15
+multispec-65,Frontier A zero-shot,differentiator,2,4,0.5,v15
+multispec-65,Frontier A zero-shot,gain-trim,0,2,0.0,v15
+multispec-65,Frontier A zero-shot,h-bridge,1,3,0.3333333333333333,v15
+multispec-65,Frontier A zero-shot,ina,5,5,1.0,v15
+multispec-65,Frontier A zero-shot,integrator,1,2,0.5,v15
+multispec-65,Frontier A zero-shot,ldo,1,2,0.5,v15
+multispec-65,Frontier A zero-shot,level-shift,2,6,0.3333333333333333,v15
+multispec-65,Frontier A zero-shot,noninv-amp,4,6,0.6666666666666666,v15
+multispec-65,Frontier A zero-shot,sallen-key,1,4,0.25,v15
+multispec-65,Frontier A zero-shot,schmitt,0,2,0.0,v15

@@ -1,91 +1,31 @@
 # PhyChip
 
-**A physics simulator as a verifiable reward for reinforcement learning — training a language model to design analog circuits.**
+Post-training language models to generate SPICE circuits across **23 analog circuit families**. ngspice computes the response; the test bench selects the stimulus, observation window and pass thresholds. All electrical results are simulations, not hardware measurements.
 
-[![License](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
-[![Models](https://img.shields.io/badge/models-🤗%20Hugging%20Face-yellow.svg)](https://huggingface.co/NithinReddyG)
+## Run the checks
 
----
-
-## The idea
-
-Most generative tasks are hard to grade automatically — you need a human, or a model judging another model. Analog circuit design is different: a circuit is **correct or not**, and a physics simulator can tell you which. Run the design in [ngspice](https://ngspice.sourceforge.io/), measure what it actually does, and compare it to the target spec. That objective check is exactly what reinforcement learning needs — a reward you can trust.
-
-PhyChip turns that check into the reward signal. A language model reads a natural-language spec, writes a SPICE netlist, and the simulator decides the reward:
-
-```
-   spec (natural language)
-            │
-            ▼
-   ┌──────────────────┐     SPICE netlist
-   │  language model  │ ───────────────────►  ┌──────────┐
-   └──────────────────┘                       │  ngspice │  simulate
-            ▲                                  └────┬─────┘
-            │                                       ▼
-            │                                measure the circuit
-            │      reward                    (gain, bandwidth, …)
-            └──────────────────────────────  meets spec within ±30%?
-                                                   pass / fail
+```sh
+python3 experiments/verify.py
+python3 -m unittest discover -s tests -p 'test_score_cli.py'
 ```
 
-The model only improves by producing circuits that **actually simulate and meet spec**. There is no learned reward model to game — the reward *is* the physics.
+## Current results
 
-## What's here
+| Comparison | Result |
+|---|---|
+| First answer, Familiar-200 (v15, step 75) | Distilled SFT **141/200**; three RL runs from that checkpoint **179, 175, 172**. Allow eight sampled answers and the counts are **184** before versus **186, 177, 181** after. |
+| Sizing, Tight-200 (v16.1) | Literal values **80/200** vs executable equations **140/200**, averaged across two paired training seeds. |
+| Buck setpoint sweep (v16.1) | Demonstration-trained RL **19/27**; substituting setpoints into its controller template **20/27**; best demonstrated template **27/27**. |
+| Verifier audit | The old grader gave zero to all **49** known cases. **37/68** fresh probes received full reward without the intended behavior; all 37 scored zero after the fix. Not 117 distinct exploits. |
+| Fixed-answer replay | **273/6,761** unique jobs changed verdict: 112 gains, 161 losses. |
 
-- **The environment** — ngspice wrapped as a deterministic reward oracle, with **23 per-circuit measurement harnesses** (102 tests) that measure real figures-of-merit and reject designs that fake them.
-- **Training** — SFT on ~15K simulator-verified pairs → GRPO (group-relative, no critic; 1,282-spec pool) on a small base model with LoRA.
-- **Two benchmarks** — an in-distribution set and a **contamination-free** set of novel circuit types, with automatic ngspice scoring.
-- **A reward-robustness audit** — adversarial "reward hacks" and the topology guard that defeats them.
+The early AnalogCoder and 50-task development scores are not the basis for these claims. We did not establish generalization to unseen circuit families.
 
-## Results
+## Repository map
 
-| Benchmark | What it measures | Best model |
-|---|---|---|
-| **AnalogCoder** (24, external) | textbook circuits | **22/24 (91.7%)** — ahead of much larger open models (gpt-oss-20B: 19/24) |
-| **phy-chip-bench-v1** (40) | in-distribution capability | **19/23** topology |
-| **phy-chip-bench-v2** (50) | generalization to *unseen circuit types* | **only RL generalizes** — base/SFT 0/50, RL ~10/50 |
-
-- **Reward robustness:** an adversarial audit took reward hacks from **4/12 → 0/12** with no regression on legitimate circuits.
-- **Base vs instruct:** the same recipe **lifts a base model (16/40)** but **collapses an instruction-tuned one (0/40)** — fine-tune the base.
-
-Full write-up: **[`final_report/PhyChip_Technical_Report.md`](final_report/PhyChip_Technical_Report.md)**.
-
-## Models
-
-LoRA adapters on Hugging Face — [`NithinReddyG/PhyChip-SmolLM3-3B-*`](https://huggingface.co/NithinReddyG):
-`base-SFT`, `base-GRPO-v3`, `base-L2L3-GRPO`, `instruct-SFT`, `instruct-GRPO-v1`, `instruct-GRPO-v2`.
-
-## Quickstart
-
-```bash
-pip install -e athma-train
-ngspice --version            # ngspice must be on PATH (e.g. via conda-forge)
-
-# evaluate an adapter on the contamination-free benchmark
-python athma-train/scripts/eval_on_bench_v1.py \
-  --base HuggingFaceTB/SmolLM3-3B-Base \
-  --adapter NithinReddyG/PhyChip-SmolLM3-3B-base-GRPO-v3 \
-  --bench eval_sets/phychip_bench_v2/bench_v2.jsonl --output-dir /tmp/eval
-```
-
-## How scoring works
-
-Every benchmark task is graded the same deterministic way:
-
-1. The model emits a SPICE netlist (greedy, pass@1).
-2. Extract it → check it has real devices and an analysis directive → **run it in ngspice**.
-3. The circuit's harness measures the actual figure-of-merit and checks it is **within ±30% of the target**.
-4. **Pass = it simulates *and* meets spec.** (pass@k with bootstrap confidence intervals for the headline claims.)
-
-## Layout
-
-```
-athma-train/athma_train/   the environment: spice_gate + 23 measurement harnesses
-athma-train/scripts/       trainers (SFT, GRPO), evaluation, reward-hack grader
-athma-train/tests/         harness tests
-eval_sets/                 the two benchmarks
-final_report/              technical report + figures
-```
+- [`experiments/`](experiments/): per-run training metrics, per-task verdicts, configs, controlled comparisons, limitations and verification instructions.
+- [`rl/`](rl/): training, generation and scoring utilities. `rl/score.py` is the historical scoring entry point, not the operating-condition verifier used in the latest replay.
+- [`athma-train/`](athma-train/) and [`eval_sets/`](eval_sets/): early environment and evaluation code. Benchmark names, scorer revisions and denominators matter when comparing scores.
 
 ## License
 

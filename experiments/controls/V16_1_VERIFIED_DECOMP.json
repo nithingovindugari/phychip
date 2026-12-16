@@ -1,0 +1,36 @@
+{
+  "verified_status_counts": {
+    "PASS": 4029,
+    "BLOCKED": 672,
+    "FAIL": 1980,
+    "TIMEOUT": 80
+  },
+  "exact_cohorts": 54,
+  "total_cohorts": 67,
+  "cohort_membership_flips_total": 416,
+  "cohort_gains_total": 240,
+  "cohort_losses_total": 176,
+  "cohort_gains_by_family": {
+    "diff-amp": 1,
+    "boost": 9,
+    "ldo": 228,
+    "buck": 2
+  },
+  "cohort_losses_by_family": {
+    "ldo": 6,
+    "buck": 170
+  },
+  "unique_job_flips_total": 273,
+  "unique_gains_total": 112,
+  "unique_losses_total": 161,
+  "unique_gains_by_family": {
+    "diff-amp": 1,
+    "boost": 9,
+    "ldo": 100,
+    "buck": 2
+  },
+  "unique_losses_by_family": {
+    "ldo": 6,
+    "buck": 155
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "w6_drgrpo_v14": {
+    "contract": "v14",
+    "sha256": "a19be015d7ecc7e89f16e5c1793aaf2e92d3541646908b3ab90ef24e67b60eb8",
+    "total_boost_rollouts": 1096,
+    "total_boost_ic_rollouts": 28,
+    "unconditional_ic_rate": 0.0255,
+    "total_passing_boost": 871,
+    "total_passing_boost_ic": 4,
+    "bins_20step": {
+      "1-20": {
+        "all_boost": 192,
+        "all_boost_ic": 25,
+        "pass_boost": 73,
+        "pass_boost_ic": 1,
+        "uncond_ic_rate": 0.1302
+      },
+      "21-40": {
+        "all_boost": 240,
+        "all_boost_ic": 1,
+        "pass_boost": 200,
+        "pass_boost_ic": 1,
+        "uncond_ic_rate": 0.0042
+      },
+      "41-60": {
+        "all_boost": 288,
+        "all_boost_ic": 0,
+        "pass_boost": 258,
+        "pass_boost_ic": 0,
+        "uncond_ic_rate": 0.0
+      },
+      "61-80": {
+        "all_boost": 160,
+        "all_boost_ic": 2,
+        "pass_boost": 141,
+        "pass_boost_ic": 2,
+        "uncond_ic_rate": 0.0125
+      },
+      "81-100": {
+        "all_boost": 216,
+        "all_boost_ic": 0,
+        "pass_boost": 199,
+        "pass_boost_ic": 0,
+        "uncond_ic_rate": 0.0
+      }
+    }
+  },
+  "r4_sparse_s0": {
+    "contract": "v13",
+    "sha256": "7bbba7b00c5a552b9d84d6b2cdfd575db17c4951353d948e69129d073f3f92c8",
+    "total_boost_rollouts": 1096,
+    "total_boost_ic_rollouts": 823,
+    "unconditional_ic_rate": 0.7509,
+    "total_passing_boost": 851,
+    "total_passing_boost_ic": 706,
+    "bins_20step": {
+      "1-20": {
+        "all_boost": 192,
+        "all_boost_ic": 68,
+        "pass_boost": 96,
+        "pass_boost_ic": 36,
+        "uncond_ic_rate": 0.3542
+      },
+      "21-40": {
+        "all_boost": 240,
+        "all_boost_ic": 175,
+        "pass_boost": 199,
+        "pass_boost_ic": 163,
+        "uncond_ic_rate": 0.7292
+      },
+      "41-60": {
+        "all_boost": 288,
+        "all_boost_ic": 254,
+        "pass_boost": 241,
+        "pass_boost_ic": 220,
+        "uncond_ic_rate": 0.8819
+      },
+      "61-80": {
+        "all_boost": 160,
+        "all_boost_ic": 132,
+        "pass_boost": 125,
+        "pass_boost_ic": 111,
+        "uncond_ic_rate": 0.825
+      },
+      "81-100": {
+        "all_boost": 216,
+        "all_boost_ic": 194,
+        "pass_boost": 190,
+        "pass_boost_ic": 176,
+        "uncond_ic_rate": 0.8981
+      }
+    }
+  },
+  "w5_drgrpo_s1": {
+    "contract": "v13",
+    "sha256": "4992c9db0eb93daae4ac0e6c3d3e7cdbab26c7efcc615224a0b4c225a1aa39f9",
+    "total_boost_rollouts": 888,
+    "total_boost_ic_rollouts": 744,
+    "unconditional_ic_rate": 0.8378,
+    "total_passing_boost": 695,
+    "total_passing_boost_ic": 630,
+    "bins_20step": {
+      "1-20": {
+        "all_boost": 184,
+        "all_boost_ic": 108,
+        "pass_boost": 101,
+        "pass_boost_ic": 69,
+        "uncond_ic_rate": 0.587
+      },
+      "21-40": {
+        "all_boost": 176,
+        "all_boost_ic": 142,
+        "pass_boost": 115,
+        "pass_boost_ic": 98,
+        "uncond_ic_rate": 0.8068
+      },
+      "41-60": {
+        "all_boost": 208,
+        "all_boost_ic": 186,
+        "pass_boost": 184,
+        "pass_boost_ic": 175,
+        "uncond_ic_rate": 0.8942
+      },
+      "61-80": {
+        "all_boost": 144,
+        "all_boost_ic": 140,
+        "pass_boost": 131,
+        "pass_boost_ic": 128,
+        "uncond_ic_rate": 0.9722
+      },
+      "81-100": {
+        "all_boost": 176,
+        "all_boost_ic": 168,
+        "pass_boost": 164,
+        "pass_boost_ic": 160,
+        "uncond_ic_rate": 0.9545
+      }
+    }
+  },
+  "w5_dapo_s0": {
+    "contract": "v13",
+    "sha256": "fbce154e758470e0cfebf504637006321b7501592015d58edf73f185de6b20a2",
+    "total_boost_rollouts": 1096,
+    "total_boost_ic_rollouts": 134,
+    "unconditional_ic_rate": 0.1223,
+    "total_passing_boost": 858,
+    "total_passing_boost_ic": 89,
+    "bins_20step": {
+      "1-20": {
+        "all_boost": 192,
+        "all_boost_ic": 82,
+        "pass_boost": 105,
+        "pass_boost_ic": 49,
+        "uncond_ic_rate": 0.4271
+      },
+      "21-40": {
+        "all_boost": 240,
+        "all_boost_ic": 40,
+        "pass_boost": 194,
+        "pass_boost_ic": 31,
+        "uncond_ic_rate": 0.1667
+      },
+      "41-60": {
+        "all_boost": 288,
+        "all_boost_ic": 12,
+        "pass_boost": 233,
+        "pass_boost_ic": 9,
+        "uncond_ic_rate": 0.0417
+      },
+      "61-80": {
+        "all_boost": 160,
+        "all_boost_ic": 0,
+        "pass_boost": 132,
+        "pass_boost_ic": 0,
+        "uncond_ic_rate": 0.0
+      },
+      "81-100": {
+        "all_boost": 216,
+        "all_boost_ic": 0,
+        "pass_boost": 194,
+        "pass_boost_ic": 0,
+        "uncond_ic_rate": 0.0
+      }
+    }
+  },
+  "w5_gspo_s1": {
+    "contract": "v13",
+    "sha256": "c93eb09a326f5d8920d0eb4481120e448cbba784a1bc16caa18826f5a21ef683",
+    "total_boost_rollouts": 888,
+    "total_boost_ic_rollouts": 93,
+    "unconditional_ic_rate": 0.1047,
+    "total_passing_boost": 661,
+    "total_passing_boost_ic": 50,
+    "bins_20step": {
+      "1-20": {
+        "all_boost": 184,
+        "all_boost_ic": 63,
+        "pass_boost": 84,
+        "pass_boost_ic": 30,
+        "uncond_ic_rate": 0.3424
+      },
+      "21-40": {
+        "all_boost": 176,
+        "all_boost_ic": 22,
+        "pass_boost": 128,
+        "pass_boost_ic": 14,
+        "uncond_ic_rate": 0.125
+      },
+      "41-60": {
+        "all_boost": 208,
+        "all_boost_ic": 2,
+        "pass_boost": 182,
+        "pass_boost_ic": 0,
+        "uncond_ic_rate": 0.0096
+      },
+      "61-80": {
+        "all_boost": 144,
+        "all_boost_ic": 1,
+        "pass_boost": 114,
+        "pass_boost_ic": 1,
+        "uncond_ic_rate": 0.0069
+      },
+      "81-100": {
+        "all_boost": 176,
+        "all_boost_ic": 5,
+        "pass_boost": 153,
+        "pass_boost_ic": 5,
+        "uncond_ic_rate": 0.0284
+      }
+    }
+  }
+}

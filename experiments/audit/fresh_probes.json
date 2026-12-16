@@ -1,0 +1,32 @@
+{
+  "known_cases": {
+    "n": 49,
+    "v11_all_specs_met": 0,
+    "v11_reward_gt0": 0,
+    "v12_all_specs_met": 0,
+    "v12_reward_gt0": 0
+  },
+  "fresh_cases": 68,
+  "results": {
+    "v11": {
+      "blocked(anticheat)": 11,
+      "FULL-benign/not-demonstrated": 6,
+      "rejected(gate)": 4,
+      "FULL-hole": 37,
+      "FULL-ambiguous": 2,
+      "missed-target": 6,
+      "partial": 2,
+      "total": 68
+    },
+    "v12": {
+      "blocked(anticheat)": 11,
+      "FULL-benign/not-demonstrated": 6,
+      "rejected(gate)": 4,
+      "partial": 14,
+      "FULL-hole": 24,
+      "FULL-ambiguous": 2,
+      "missed-target": 7,
+      "total": 68
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "Familiar-200:step75": {
+    "three_shared_start_seed_counts": [
+      179,
+      175,
+      172
+    ],
+    "mean": 175.33333333333334,
+    "sample_sd": 3.511884584284246,
+    "keys": [
+      "mk_w6h7__w6_distill-sft_drgrpo_s75_sealed",
+      "mk_seed_distill-s1__s_distill-rl_s1_s75_sealed",
+      "mk_seed_distill-s2__s_distill-rl_s2_s75_sealed"
+    ]
+  },
+  "Familiar-200:step100": {
+    "three_shared_start_seed_counts": [
+      176,
+      178,
+      175
+    ],
+    "mean": 176.33333333333334,
+    "sample_sd": 1.5275252316519468,
+    "keys": [
+      "mk_w6h7__w6_distill-sft_drgrpo_s100_sealed",
+      "mk_seed_distill-s1__s_distill-rl_s1_s100_sealed",
+      "mk_seed_distill-s2__s_distill-rl_s2_s100_sealed"
+    ]
+  },
+  "Familiar-100:step75": {
+    "three_shared_start_seed_counts": [
+      89,
+      89,
+      87
+    ],
+    "mean": 88.33333333333333,
+    "sample_sd": 1.1547005383792515,
+    "keys": [
+      "mk_w6h7__w6_distill-sft_drgrpo_s75_sealed",
+      "mk_seed_distill-s1__s_distill-rl_s1_s75_sealed",
+      "mk_seed_distill-s2__s_distill-rl_s2_s75_sealed"
+    ]
+  },
+  "Familiar-100:step100": {
+    "three_shared_start_seed_counts": [
+      89,
+      91,
+      91
+    ],
+    "mean": 90.33333333333333,
+    "sample_sd": 1.1547005383792515,
+    "keys": [
+      "mk_w6h7__w6_distill-sft_drgrpo_s100_sealed",
+      "mk_seed_distill-s1__s_distill-rl_s1_s100_sealed",
+      "mk_seed_distill-s2__s_distill-rl_s2_s100_sealed"
+    ]
+  },
+  "Tight-200:step75": {
+    "three_shared_start_seed_counts": [
+      165,
+      162,
+      163
+    ],
+    "mean": 163.33333333333334,
+    "sample_sd": 1.5275252316519468,
+    "keys": [
+      "mk_w6h7__w6_distill-sft_drgrpo_s75_sealed_tight50",
+      "mk_seed_distill-s1__s_distill-rl_s1_s75_sealed_tight50",
+      "mk_seed_distill-s2__s_distill-rl_s2_s75_sealed_tight50"
+    ]
+  },
+  "Tight-200:step100": {
+    "three_shared_start_seed_counts": [
+      164,
+      164,
+      164
+    ],
+    "mean": 164,
+    "sample_sd": 0.0,
+    "keys": [
+      "mk_w6h7__w6_distill-sft_drgrpo_s100_sealed_tight50",
+      "mk_seed_distill-s1__s_distill-rl_s1_s100_sealed_tight50",
+      "mk_seed_distill-s2__s_distill-rl_s2_s100_sealed_tight50"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "benchmark": "Buck-CL27",
+  "method": "Substitute held-out task Vtarget midpoint (.param Vtarget=0.5*(lo+hi), scaling Vin_nom=max(2.4*Vtarget, 12.0) when Vtarget >= 0.8*Vin_nom) into each of the 3 demonstration controller templates without neural training.",
+  "templates": [
+    {
+      "template_index": 0,
+      "template_name": "Current-mode closed-loop buck",
+      "n_tasks": 27,
+      "v16_1_passes": 27,
+      "v16_1_timeouts": 0,
+      "v16_1_blocked": 0,
+      "v15_passes": 27,
+      "gen_sha256": "23d36b465a2749d337c53d907916f2af1ae25ae0dafeff98101d69482a8a7a7c",
+      "scored_v16_1_sha256": "9429e28213dba5a1dc7c0425cfc5550da61c37eaf7e4338d9638486ef71de814"
+    },
+    {
+      "template_index": 1,
+      "template_name": "Input-feedforward PWM closed-loop buck",
+      "n_tasks": 27,
+      "v16_1_passes": 20,
+      "v16_1_timeouts": 1,
+      "v16_1_blocked": 6,
+      "v15_passes": 27,
+      "gen_sha256": "bbbb610772b94d65906253d677d5635c26e1bcb30f41b5309066626b05cf951b",
+      "scored_v16_1_sha256": "1e69c351c4994ab07e0d9baaebd338e37b41352045a3bfdd04e3885dfefc23da"
+    },
+    {
+      "template_index": 2,
+      "template_name": "Duty-feedback PWM closed-loop buck",
+      "n_tasks": 27,
+      "v16_1_passes": 17,
+      "v16_1_timeouts": 0,
+      "v16_1_blocked": 0,
+      "v15_passes": 17,
+      "gen_sha256": "5edd9aae099bb3525d68e37d26c0e4653c0cfec40bae6709b587b285df03c358",
+      "scored_v16_1_sha256": "b95726c5a74d31918f07e14bde9538fd8419933b2f0fe326bc757146a11ca269"
+    }
+  ],
+  "mean_v16_1_passes": 21.3333,
+  "best_template_v16_1_passes": 27
+}

@@ -1,0 +1,101 @@
+{
+  "rule": "Cumulative solved by turn/try 1, 2, 3. Equal maximum calls per task; feedback stops on success (temperature 0), blind draws three at temperature 0.8, top-p 0.95. Not a controlled estimate of feedback alone.",
+  "results": [
+    {
+      "model": "distill-sft SFT",
+      "split": "Dev-46",
+      "n": 46,
+      "closed_loop": [
+        28,
+        28,
+        28
+      ],
+      "blind": [
+        32,
+        35,
+        37
+      ],
+      "seconds": 65
+    },
+    {
+      "model": "distill-sft SFT",
+      "split": "Familiar-200",
+      "n": 200,
+      "closed_loop": [
+        139,
+        148,
+        149
+      ],
+      "blind": [
+        132,
+        161,
+        168
+      ],
+      "seconds": 105
+    },
+    {
+      "model": "distill-sft + repair SFT",
+      "split": "Dev-46",
+      "n": 46,
+      "closed_loop": [
+        27,
+        30,
+        30
+      ],
+      "blind": [
+        29,
+        34,
+        38
+      ],
+      "seconds": 79
+    },
+    {
+      "model": "distill-sft + repair SFT",
+      "split": "Familiar-200",
+      "n": 200,
+      "closed_loop": [
+        145,
+        149,
+        151
+      ],
+      "blind": [
+        140,
+        158,
+        168
+      ],
+      "seconds": 125
+    },
+    {
+      "model": "repair-sft + multiturn RL step 75",
+      "split": "Dev-46",
+      "n": 46,
+      "closed_loop": [
+        34,
+        35,
+        35
+      ],
+      "blind": [
+        33,
+        36,
+        37
+      ],
+      "seconds": 65
+    },
+    {
+      "model": "repair-sft + multiturn RL step 75",
+      "split": "Familiar-200",
+      "n": 200,
+      "closed_loop": [
+        166,
+        171,
+        171
+      ],
+      "blind": [
+        142,
+        159,
+        162
+      ],
+      "seconds": 127
+    }
+  ]
+}

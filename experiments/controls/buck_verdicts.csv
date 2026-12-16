@@ -1,0 +1,298 @@
+model,task,v15_pass,v16_1_status,v16_1_reason
+distill-sft_start,buck-cl30-00-9f29a130,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-02-d84bdb34,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-03-914204c2,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-04-b8736b99,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-05-c020bad9,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-06-a416ea84,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-07-8c92bebd,True,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-08-94d36273,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-09-fbd04e1a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-11-4819f531,True,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-12-8ab31b5a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-13-a22eea49,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-14-c4495da7,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-15-7b1bd539,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-16-cc6f2aa5,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-17-b7edbb1d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-18-e0b04046,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-19-f1e42019,True,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-20-56824d16,True,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-21-77c52f3f,True,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-22-49dd409d,True,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-23-65cebb6f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-24-c72ae967,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-25-e38e216c,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-26-566afbb6,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-27-585348db,False,BLOCKED,buck failed +20% line-step recovery within 2%
+distill-sft_start,buck-cl30-29-dce81cca,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-00-9f29a130,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-02-d84bdb34,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-03-914204c2,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-04-b8736b99,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-05-c020bad9,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-06-a416ea84,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-07-8c92bebd,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-08-94d36273,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-09-fbd04e1a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-11-4819f531,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-12-8ab31b5a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-13-a22eea49,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-14-c4495da7,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-15-7b1bd539,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-16-cc6f2aa5,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-17-b7edbb1d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-18-e0b04046,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-19-f1e42019,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-20-56824d16,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-21-77c52f3f,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-22-49dd409d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-23-65cebb6f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-24-c72ae967,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-25-e38e216c,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-26-566afbb6,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-27-585348db,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s0,buck-cl30-29-dce81cca,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-00-9f29a130,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-02-d84bdb34,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-03-914204c2,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-04-b8736b99,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-05-c020bad9,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-06-a416ea84,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-07-8c92bebd,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-08-94d36273,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-09-fbd04e1a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-11-4819f531,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-12-8ab31b5a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-13-a22eea49,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-14-c4495da7,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-15-7b1bd539,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-16-cc6f2aa5,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-17-b7edbb1d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-18-e0b04046,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-19-f1e42019,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-20-56824d16,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-21-77c52f3f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-22-49dd409d,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-23-65cebb6f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-24-c72ae967,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-25-e38e216c,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-26-566afbb6,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-27-585348db,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck0_s1,buck-cl30-29-dce81cca,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-00-9f29a130,True,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-02-d84bdb34,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-03-914204c2,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-04-b8736b99,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-05-c020bad9,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-06-a416ea84,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-07-8c92bebd,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-08-94d36273,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-09-fbd04e1a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-11-4819f531,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-12-8ab31b5a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-13-a22eea49,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-14-c4495da7,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-15-7b1bd539,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-16-cc6f2aa5,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-17-b7edbb1d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-18-e0b04046,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-19-f1e42019,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-20-56824d16,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-21-77c52f3f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-22-49dd409d,True,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-23-65cebb6f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-24-c72ae967,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-25-e38e216c,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-26-566afbb6,True,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-27-585348db,True,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s0,buck-cl30-29-dce81cca,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-00-9f29a130,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-02-d84bdb34,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-03-914204c2,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-04-b8736b99,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-05-c020bad9,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-06-a416ea84,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-07-8c92bebd,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-08-94d36273,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-09-fbd04e1a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-11-4819f531,True,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-12-8ab31b5a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-13-a22eea49,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-14-c4495da7,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-15-7b1bd539,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-16-cc6f2aa5,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-17-b7edbb1d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-18-e0b04046,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-19-f1e42019,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-20-56824d16,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-21-77c52f3f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-22-49dd409d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-23-65cebb6f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-24-c72ae967,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-25-e38e216c,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-26-566afbb6,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-27-585348db,False,BLOCKED,buck failed +20% line-step recovery within 2%
+cont_sft_buck0_s1,buck-cl30-29-dce81cca,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-00-9f29a130,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-02-d84bdb34,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-03-914204c2,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-04-b8736b99,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-05-c020bad9,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-06-a416ea84,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-07-8c92bebd,True,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-08-94d36273,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-09-fbd04e1a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-11-4819f531,True,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-12-8ab31b5a,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-13-a22eea49,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-14-c4495da7,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-15-7b1bd539,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-16-cc6f2aa5,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-17-b7edbb1d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-18-e0b04046,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-19-f1e42019,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-20-56824d16,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-21-77c52f3f,True,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-22-49dd409d,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-23-65cebb6f,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-24-c72ae967,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-25-e38e216c,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-26-566afbb6,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-27-585348db,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck0_v16_s0,buck-cl30-29-dce81cca,False,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck24_s0,buck-cl30-00-9f29a130,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck24_s0,buck-cl30-02-d84bdb34,True,PASS,pass
+sft_buck24_s0,buck-cl30-03-914204c2,True,PASS,pass
+sft_buck24_s0,buck-cl30-04-b8736b99,True,PASS,pass
+sft_buck24_s0,buck-cl30-05-c020bad9,True,PASS,pass
+sft_buck24_s0,buck-cl30-06-a416ea84,True,PASS,pass
+sft_buck24_s0,buck-cl30-07-8c92bebd,True,PASS,pass
+sft_buck24_s0,buck-cl30-08-94d36273,True,PASS,pass
+sft_buck24_s0,buck-cl30-09-fbd04e1a,True,PASS,pass
+sft_buck24_s0,buck-cl30-11-4819f531,True,PASS,pass
+sft_buck24_s0,buck-cl30-12-8ab31b5a,True,PASS,pass
+sft_buck24_s0,buck-cl30-13-a22eea49,True,PASS,pass
+sft_buck24_s0,buck-cl30-14-c4495da7,True,PASS,pass
+sft_buck24_s0,buck-cl30-15-7b1bd539,True,PASS,pass
+sft_buck24_s0,buck-cl30-16-cc6f2aa5,True,PASS,pass
+sft_buck24_s0,buck-cl30-17-b7edbb1d,True,PASS,pass
+sft_buck24_s0,buck-cl30-18-e0b04046,True,PASS,pass
+sft_buck24_s0,buck-cl30-19-f1e42019,True,PASS,pass
+sft_buck24_s0,buck-cl30-20-56824d16,True,PASS,pass
+sft_buck24_s0,buck-cl30-21-77c52f3f,True,PASS,pass
+sft_buck24_s0,buck-cl30-22-49dd409d,True,PASS,pass
+sft_buck24_s0,buck-cl30-23-65cebb6f,True,PASS,pass
+sft_buck24_s0,buck-cl30-24-c72ae967,False,FAIL,numeric target miss or missing measurement
+sft_buck24_s0,buck-cl30-25-e38e216c,True,PASS,pass
+sft_buck24_s0,buck-cl30-26-566afbb6,False,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+sft_buck24_s0,buck-cl30-27-585348db,False,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+sft_buck24_s0,buck-cl30-29-dce81cca,False,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+sft_buck24_s1,buck-cl30-00-9f29a130,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck24_s1,buck-cl30-02-d84bdb34,True,PASS,pass
+sft_buck24_s1,buck-cl30-03-914204c2,True,PASS,pass
+sft_buck24_s1,buck-cl30-04-b8736b99,True,PASS,pass
+sft_buck24_s1,buck-cl30-05-c020bad9,True,PASS,pass
+sft_buck24_s1,buck-cl30-06-a416ea84,True,PASS,pass
+sft_buck24_s1,buck-cl30-07-8c92bebd,True,PASS,pass
+sft_buck24_s1,buck-cl30-08-94d36273,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck24_s1,buck-cl30-09-fbd04e1a,True,PASS,pass
+sft_buck24_s1,buck-cl30-11-4819f531,True,PASS,pass
+sft_buck24_s1,buck-cl30-12-8ab31b5a,True,PASS,pass
+sft_buck24_s1,buck-cl30-13-a22eea49,True,PASS,pass
+sft_buck24_s1,buck-cl30-14-c4495da7,True,BLOCKED,buck failed +20% line-step recovery within 2%
+sft_buck24_s1,buck-cl30-15-7b1bd539,True,PASS,pass
+sft_buck24_s1,buck-cl30-16-cc6f2aa5,True,PASS,pass
+sft_buck24_s1,buck-cl30-17-b7edbb1d,True,PASS,pass
+sft_buck24_s1,buck-cl30-18-e0b04046,True,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+sft_buck24_s1,buck-cl30-19-f1e42019,True,PASS,pass
+sft_buck24_s1,buck-cl30-20-56824d16,True,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+sft_buck24_s1,buck-cl30-21-77c52f3f,True,PASS,pass
+sft_buck24_s1,buck-cl30-22-49dd409d,True,PASS,pass
+sft_buck24_s1,buck-cl30-23-65cebb6f,True,PASS,pass
+sft_buck24_s1,buck-cl30-24-c72ae967,True,PASS,pass
+sft_buck24_s1,buck-cl30-25-e38e216c,True,PASS,pass
+sft_buck24_s1,buck-cl30-26-566afbb6,True,PASS,pass
+sft_buck24_s1,buck-cl30-27-585348db,False,BLOCKED,converter lacks repeated energy-storage switching
+sft_buck24_s1,buck-cl30-29-dce81cca,False,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+cont_sft_buck24_s0,buck-cl30-00-9f29a130,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-02-d84bdb34,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-03-914204c2,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-04-b8736b99,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-05-c020bad9,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-06-a416ea84,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-07-8c92bebd,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-08-94d36273,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-09-fbd04e1a,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-11-4819f531,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-12-8ab31b5a,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-13-a22eea49,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-14-c4495da7,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-15-7b1bd539,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-16-cc6f2aa5,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-17-b7edbb1d,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-18-e0b04046,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-19-f1e42019,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-20-56824d16,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-21-77c52f3f,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-22-49dd409d,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-23-65cebb6f,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-24-c72ae967,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-25-e38e216c,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-26-566afbb6,True,PASS,pass
+cont_sft_buck24_s0,buck-cl30-27-585348db,False,BLOCKED,converter lacks repeated energy-storage switching
+cont_sft_buck24_s0,buck-cl30-29-dce81cca,False,BLOCKED,converter lacks repeated energy-storage switching
+cont_sft_buck24_s1,buck-cl30-00-9f29a130,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-02-d84bdb34,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-03-914204c2,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-04-b8736b99,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-05-c020bad9,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-06-a416ea84,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-07-8c92bebd,False,FAIL,numeric target miss or missing measurement
+cont_sft_buck24_s1,buck-cl30-08-94d36273,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-09-fbd04e1a,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-11-4819f531,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-12-8ab31b5a,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-13-a22eea49,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-14-c4495da7,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-15-7b1bd539,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-16-cc6f2aa5,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-17-b7edbb1d,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-18-e0b04046,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-19-f1e42019,False,FAIL,numeric target miss or missing measurement
+cont_sft_buck24_s1,buck-cl30-20-56824d16,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-21-77c52f3f,False,FAIL,numeric target miss or missing measurement
+cont_sft_buck24_s1,buck-cl30-22-49dd409d,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-23-65cebb6f,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-24-c72ae967,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-25-e38e216c,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-26-566afbb6,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-27-585348db,True,PASS,pass
+cont_sft_buck24_s1,buck-cl30-29-dce81cca,False,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck24_v16_s0,buck-cl30-00-9f29a130,True,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+rl_buck24_v16_s0,buck-cl30-02-d84bdb34,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-03-914204c2,True,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck24_v16_s0,buck-cl30-04-b8736b99,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-05-c020bad9,True,BLOCKED,buck failed +20% line-step recovery within 2%
+rl_buck24_v16_s0,buck-cl30-06-a416ea84,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-07-8c92bebd,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-08-94d36273,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-09-fbd04e1a,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-11-4819f531,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-12-8ab31b5a,True,TIMEOUT,simulator CPU budget exhausted (90 CPU-s)
+rl_buck24_v16_s0,buck-cl30-13-a22eea49,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-14-c4495da7,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-15-7b1bd539,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-16-cc6f2aa5,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-17-b7edbb1d,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-18-e0b04046,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-19-f1e42019,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-20-56824d16,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-21-77c52f3f,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-22-49dd409d,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-23-65cebb6f,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-24-c72ae967,True,PASS,pass
+rl_buck24_v16_s0,buck-cl30-25-e38e216c,False,BLOCKED,converter lacks repeated energy-storage switching
+rl_buck24_v16_s0,buck-cl30-26-566afbb6,False,BLOCKED,converter lacks repeated energy-storage switching
+rl_buck24_v16_s0,buck-cl30-27-585348db,False,BLOCKED,converter lacks repeated energy-storage switching
+rl_buck24_v16_s0,buck-cl30-29-dce81cca,False,BLOCKED,converter lacks repeated energy-storage switching

@@ -1,0 +1,22 @@
+{
+  "algo": "drgrpo",
+  "reward": "logdist",
+  "steps": 100,
+  "prompts": 12,
+  "oversample": 2.0,
+  "k": 8,
+  "iters": 2,
+  "lr": 2e-05,
+  "max_new": 768,
+  "mb": 8,
+  "tok_budget": 2400,
+  "procs": 8,
+  "seed": 0,
+  "port": 8101,
+  "gpu_frac": 0.3,
+  "eval_every": 25,
+  "pg_coef": 1.0,
+  "her_coef": 0.0,
+  "her_max": 32,
+  "kl_coef": 0.0
+}

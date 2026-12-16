@@ -1,6 +1,6 @@
 # PhyChip RL: training small models against a circuit simulator
 
-Code for the experiments in "What Breaks When Physics Becomes the Reward?". Code only. Training data, model weights and the held-out test sets are not released.
+Training and evaluation utilities. For exported run metrics and verified comparisons, see [the experiment records](../experiments/). This code release does not include the private scorer patches, training corpus, held-out prompts, or weights.
 
 ## What is here
 

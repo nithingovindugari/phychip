@@ -1,0 +1,350 @@
+{
+  "did_rl_minus_sft_24_vs_0": {
+    "v16_1": {
+      "buck_cl30_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.1111,
+        "mean_gain_buck0": 0.0,
+        "did_interaction": -0.1111,
+        "ci95_did": [
+          -0.2593,
+          0.037
+        ],
+        "sign_flip_p": 0.375
+      },
+      "buck_cl30_any8": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": 0.0,
+        "mean_gain_buck0": 0.037,
+        "did_interaction": -0.037,
+        "ci95_did": [
+          -0.1111,
+          0.0
+        ],
+        "sign_flip_p": 1.0
+      },
+      "buck_cl30_k8_sample_rate": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.1111,
+        "mean_gain_buck0": 0.0046,
+        "did_interaction": -0.1157,
+        "ci95_did": [
+          -0.2083,
+          -0.0185
+        ],
+        "sign_flip_p": 0.035939
+      },
+      "Familiar-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": 0.065,
+        "mean_gain_buck0": 0.005,
+        "did_interaction": 0.06,
+        "ci95_did": [
+          -0.005,
+          0.125
+        ],
+        "sign_flip_p": 0.094838
+      },
+      "Tight-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": 0.03,
+        "mean_gain_buck0": 0.025,
+        "did_interaction": 0.005,
+        "ci95_did": [
+          -0.065,
+          0.075
+        ],
+        "sign_flip_p": 1.0
+      },
+      "Dev-46_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 46,
+        "mean_gain_buck24": 0.0217,
+        "mean_gain_buck0": -0.0217,
+        "did_interaction": 0.0435,
+        "ci95_did": [
+          -0.1087,
+          0.1957
+        ],
+        "sign_flip_p": 0.794922
+      }
+    },
+    "v15": {
+      "buck_cl30_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": 0.0,
+        "mean_gain_buck0": 0.0,
+        "did_interaction": 0.0,
+        "ci95_did": [
+          -0.1111,
+          0.1111
+        ],
+        "sign_flip_p": 1.0
+      },
+      "buck_cl30_any8": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": 0.0,
+        "mean_gain_buck0": 0.037,
+        "did_interaction": -0.037,
+        "ci95_did": [
+          -0.2593,
+          0.1852
+        ],
+        "sign_flip_p": 1.0
+      },
+      "buck_cl30_k8_sample_rate": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.0648,
+        "mean_gain_buck0": 0.0,
+        "did_interaction": -0.0648,
+        "ci95_did": [
+          -0.1667,
+          0.0509
+        ],
+        "sign_flip_p": 0.297334
+      },
+      "Familiar-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": 0.055,
+        "mean_gain_buck0": -0.005,
+        "did_interaction": 0.06,
+        "ci95_did": [
+          -0.005,
+          0.125
+        ],
+        "sign_flip_p": 0.094818
+      },
+      "Tight-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": 0.0,
+        "mean_gain_buck0": 0.03,
+        "did_interaction": -0.03,
+        "ci95_did": [
+          -0.095,
+          0.035
+        ],
+        "sign_flip_p": 0.451871
+      },
+      "Dev-46_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 46,
+        "mean_gain_buck24": 0.0217,
+        "mean_gain_buck0": -0.0217,
+        "did_interaction": 0.0435,
+        "ci95_did": [
+          -0.1087,
+          0.1957
+        ],
+        "sign_flip_p": 0.794922
+      }
+    }
+  },
+  "did_rl_minus_cont_sft_24_vs_0": {
+    "v16_1": {
+      "buck_cl30_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.2222,
+        "mean_gain_buck0": 0.0,
+        "did_interaction": -0.2222,
+        "ci95_did": [
+          -0.3704,
+          -0.0741
+        ],
+        "sign_flip_p": 0.03125
+      },
+      "buck_cl30_any8": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.037,
+        "mean_gain_buck0": -0.1111,
+        "did_interaction": 0.0741,
+        "ci95_did": [
+          -0.1111,
+          0.2593
+        ],
+        "sign_flip_p": 0.6875
+      },
+      "buck_cl30_k8_sample_rate": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.1296,
+        "mean_gain_buck0": -0.0139,
+        "did_interaction": -0.1157,
+        "ci95_did": [
+          -0.213,
+          -0.0231
+        ],
+        "sign_flip_p": 0.036679
+      },
+      "Familiar-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": 0.075,
+        "mean_gain_buck0": 0.02,
+        "did_interaction": 0.055,
+        "ci95_did": [
+          -0.01,
+          0.12
+        ],
+        "sign_flip_p": 0.145597
+      },
+      "Tight-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": -0.04,
+        "mean_gain_buck0": 0.03,
+        "did_interaction": -0.07,
+        "ci95_did": [
+          -0.155,
+          0.015
+        ],
+        "sign_flip_p": 0.130277
+      },
+      "Dev-46_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 46,
+        "mean_gain_buck24": 0.0,
+        "mean_gain_buck0": 0.0652,
+        "did_interaction": -0.0652,
+        "ci95_did": [
+          -0.2391,
+          0.087
+        ],
+        "sign_flip_p": 0.613281
+      }
+    },
+    "v15": {
+      "buck_cl30_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.0741,
+        "mean_gain_buck0": -0.037,
+        "did_interaction": -0.037,
+        "ci95_did": [
+          -0.2222,
+          0.1481
+        ],
+        "sign_flip_p": 1.0
+      },
+      "buck_cl30_any8": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.037,
+        "mean_gain_buck0": -0.1111,
+        "did_interaction": 0.0741,
+        "ci95_did": [
+          -0.2593,
+          0.3704
+        ],
+        "sign_flip_p": 0.816711
+      },
+      "buck_cl30_k8_sample_rate": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 27,
+        "mean_gain_buck24": -0.0741,
+        "mean_gain_buck0": 0.0093,
+        "did_interaction": -0.0833,
+        "ci95_did": [
+          -0.1852,
+          0.0093
+        ],
+        "sign_flip_p": 0.136097
+      },
+      "Familiar-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": 0.065,
+        "mean_gain_buck0": 0.01,
+        "did_interaction": 0.055,
+        "ci95_did": [
+          -0.01,
+          0.12
+        ],
+        "sign_flip_p": 0.144617
+      },
+      "Tight-200_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 200,
+        "mean_gain_buck24": -0.075,
+        "mean_gain_buck0": 0.03,
+        "did_interaction": -0.105,
+        "ci95_did": [
+          -0.18,
+          -0.03
+        ],
+        "sign_flip_p": 0.00924
+      },
+      "Dev-46_greedy": {
+        "seeds_used": [
+          "s0"
+        ],
+        "n_tasks": 46,
+        "mean_gain_buck24": 0.0,
+        "mean_gain_buck0": 0.0652,
+        "did_interaction": -0.0652,
+        "ci95_did": [
+          -0.2391,
+          0.087
+        ],
+        "sign_flip_p": 0.613281
+      }
+    }
+  }
+}

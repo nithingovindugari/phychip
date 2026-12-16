@@ -1,0 +1,47 @@
+panel,model,verifier,solved
+"frontier answers, dev-46 (same answers re-scored)",gpt-6-astra,v11,22
+"frontier answers, dev-46 (same answers re-scored)",gpt-6.1-sol,v11,21
+"frontier answers, dev-46 (same answers re-scored)",claude-opus-5-5,v11,17
+"frontier answers, dev-46 (same answers re-scored)",claude-sonnet-5-5,v11,19
+"frontier answers, dev-46 (same answers re-scored)",gpt-5.6-terra,v11,13
+"frontier answers, dev-46 (same answers re-scored)",gpt-6-astra,v12,22
+"frontier answers, dev-46 (same answers re-scored)",gpt-6.1-sol,v12,21
+"frontier answers, dev-46 (same answers re-scored)",claude-opus-5-5,v12,17
+"frontier answers, dev-46 (same answers re-scored)",claude-sonnet-5-5,v12,20
+"frontier answers, dev-46 (same answers re-scored)",gpt-5.6-terra,v12,13
+"frontier answers, dev-46 (same answers re-scored)",gpt-6-astra,v13,34
+"frontier answers, dev-46 (same answers re-scored)",gpt-6.1-sol,v13,34
+"frontier answers, dev-46 (same answers re-scored)",claude-opus-5-5,v13,34
+"frontier answers, dev-46 (same answers re-scored)",claude-sonnet-5-5,v13,33
+"frontier answers, dev-46 (same answers re-scored)",gpt-5.6-terra,v13,20
+"frontier answers, dev-46 (same answers re-scored)",gpt-6-astra,v14,34
+"frontier answers, dev-46 (same answers re-scored)",gpt-6.1-sol,v14,34
+"frontier answers, dev-46 (same answers re-scored)",claude-opus-5-5,v14,34
+"frontier answers, dev-46 (same answers re-scored)",claude-sonnet-5-5,v14,33
+"frontier answers, dev-46 (same answers re-scored)",gpt-5.6-terra,v14,20
+"frontier answers, dev-46 (same answers re-scored)",gpt-6-astra,v15,34
+"frontier answers, dev-46 (same answers re-scored)",gpt-6.1-sol,v15,34
+"frontier answers, dev-46 (same answers re-scored)",claude-opus-5-5,v15,34
+"frontier answers, dev-46 (same answers re-scored)",claude-sonnet-5-5,v15,33
+"frontier answers, dev-46 (same answers re-scored)",gpt-5.6-terra,v15,20
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",hindsight-sft_all_qwen3_4b,v13,93.0
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",eq-sft_qwen3_4b,v13,148.0
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",sft-mix6eq_qwen3_4b,v13,118.0
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",r4_sparse_s0,v13,169.0
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_sparse,v13,99.0
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_sparse_her,v13,75.0
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_random,v13,58.0
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",hindsight-sft_all_qwen3_4b,v14,93
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",eq-sft_qwen3_4b,v14,148
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",sft-mix6eq_qwen3_4b,v14,118
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",r4_sparse_s0,v14,167
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_sparse,v14,99
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_sparse_her,v14,75
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_random,v14,58
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",hindsight-sft_all_qwen3_4b,v15,93
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",eq-sft_qwen3_4b,v15,148
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",sft-mix6eq_qwen3_4b,v15,118
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",r4_sparse_s0,v15,167
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_sparse,v15,103
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_sparse_her,v15,77
+"our models, sealed-200 (same answers re-scored; v11/v12 not run)",w2_drgrpo_random,v15,61

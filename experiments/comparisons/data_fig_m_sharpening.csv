@@ -1,0 +1,73 @@
+run,split,step,metric,rate,n_tasks,n_answers,scorer
+w6_distill-sft_drgrpo,dev-46,0,greedy,0.5652173913043478,46,46,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,25,greedy,0.7608695652173914,46,46,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,50,greedy,0.8260869565217391,46,46,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,75,greedy,0.8478260869565217,46,46,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,100,greedy,0.8043478260869565,46,46,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,0,any@8,0.9130434782608695,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,25,any@8,0.8695652173913043,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,50,any@8,0.8260869565217391,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,75,any@8,0.8695652173913043,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,100,any@8,0.8478260869565217,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,0,mean@8,0.6168478260869565,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,25,mean@8,0.779891304347826,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,50,mean@8,0.7880434782608695,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,75,mean@8,0.8179347826086957,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,dev-46,100,mean@8,0.8152173913043478,46,368,in-run; version not embedded
+w6_distill-sft_drgrpo,sealed-200,0,greedy,0.705,200,200,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,0,any@8,0.92,200,1600,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,0,mean@8,0.680625,200,1600,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,75,greedy,0.895,200,200,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,75,any@8,0.93,200,1600,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,75,mean@8,0.885,200,1600,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,100,greedy,0.88,200,200,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,100,any@8,0.905,200,1600,v14 run notes; embedded labels stale
+w6_distill-sft_drgrpo,sealed-200,100,mean@8,0.88375,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s1,dev-46,0,greedy,0.5652173913043478,46,46,in-run; version not embedded
+s_distill-rl_s1,dev-46,25,greedy,0.7608695652173914,46,46,in-run; version not embedded
+s_distill-rl_s1,dev-46,50,greedy,0.7608695652173914,46,46,in-run; version not embedded
+s_distill-rl_s1,dev-46,75,greedy,0.8260869565217391,46,46,in-run; version not embedded
+s_distill-rl_s1,dev-46,100,greedy,0.8478260869565217,46,46,in-run; version not embedded
+s_distill-rl_s1,dev-46,0,any@8,0.9130434782608695,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,25,any@8,0.8260869565217391,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,50,any@8,0.782608695652174,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,75,any@8,0.8260869565217391,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,100,any@8,0.9130434782608695,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,0,mean@8,0.6195652173913043,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,25,mean@8,0.7146739130434783,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,50,mean@8,0.7635869565217391,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,75,mean@8,0.8125,46,368,in-run; version not embedded
+s_distill-rl_s1,dev-46,100,mean@8,0.842391304347826,46,368,in-run; version not embedded
+s_distill-rl_s1,sealed-200,0,greedy,0.705,200,200,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,0,any@8,0.92,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,0,mean@8,0.680625,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,75,greedy,0.875,200,200,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,75,any@8,0.885,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,75,mean@8,0.865,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,100,greedy,0.89,200,200,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,100,any@8,0.905,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s1,sealed-200,100,mean@8,0.874375,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s2,dev-46,0,greedy,0.5869565217391305,46,46,in-run; version not embedded
+s_distill-rl_s2,dev-46,25,greedy,0.8043478260869565,46,46,in-run; version not embedded
+s_distill-rl_s2,dev-46,50,greedy,0.7608695652173914,46,46,in-run; version not embedded
+s_distill-rl_s2,dev-46,75,greedy,0.782608695652174,46,46,in-run; version not embedded
+s_distill-rl_s2,dev-46,100,greedy,0.8043478260869565,46,46,in-run; version not embedded
+s_distill-rl_s2,dev-46,0,any@8,0.9130434782608695,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,25,any@8,0.8695652173913043,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,50,any@8,0.8478260869565217,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,75,any@8,0.8043478260869565,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,100,any@8,0.8043478260869565,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,0,mean@8,0.6114130434782609,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,25,mean@8,0.7119565217391305,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,50,mean@8,0.7717391304347826,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,75,mean@8,0.7581521739130435,46,368,in-run; version not embedded
+s_distill-rl_s2,dev-46,100,mean@8,0.779891304347826,46,368,in-run; version not embedded
+s_distill-rl_s2,sealed-200,0,greedy,0.705,200,200,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,0,any@8,0.92,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,0,mean@8,0.680625,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,75,greedy,0.86,200,200,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,75,any@8,0.905,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,75,mean@8,0.860625,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,100,greedy,0.875,200,200,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,100,any@8,0.905,200,1600,v14 run notes; embedded labels stale
+s_distill-rl_s2,sealed-200,100,mean@8,0.858125,200,1600,v14 run notes; embedded labels stale

@@ -20,6 +20,16 @@ ap.add_argument("--note", default="")
 args = ap.parse_args()
 tasks = {t["id"]: t for t in map(json.loads, open(args.tasks))}
 rows = [json.loads(l) for l in open(args.gen)]
+if not rows:
+    ap.error("empty generation file")
+seen = set()
+for row in rows:
+    key = (row["id"], row["sample"])
+    if key[0] not in tasks or type(key[1]) is not int or key[1] < 0 or key in seen:
+        ap.error(f"unknown task, invalid or duplicate sample: {key!r}")
+    seen.add(key)
+if any((task_id, 0) not in seen for task_id, _ in seen):
+    ap.error("sample 0 missing: cannot calculate first-answer accuracy")
 
 
 def strip_think(text):
@@ -49,12 +59,14 @@ if __name__ == "__main__":
     n = len(by_task)
     rate = sum(sum(x["all_specs_met"] for x in v) / len(v) for v in by_task.values()) / n
     any_ = sum(any(x["all_specs_met"] for x in v) for v in by_task.values())
-    first = sum(v[0]["all_specs_met"] for v in by_task.values())
+    first = sum(min(v, key=lambda r: r["sample"])["all_specs_met"] for v in by_task.values())
     fam = collections.defaultdict(lambda: [0, 0])
     for v in by_task.values():
         f = fam[v[0]["circuit_id"]]; f[1] += 1; f[0] += sum(x["all_specs_met"] for x in v) / len(v)
     summary = {
         "scorer": SCORER_SEMANTICS + ("+sanitize-v12" if args.scorer == "v12" else ""), "tasks": n, "samples": len(scored),
+        "expected_tasks": len(tasks), "missing_tasks": len(tasks) - n,
+        "scorer_errors": sum("error" in s for s in scored),
         "mean_pass_rate": round(rate, 4), "pass_any": any_, "pass_first": first,
         "simulated": round(sum(s["simulated"] for s in scored) / len(scored), 4),
         "anticheat_blocked": round(sum(s["anticheat_blocked"] for s in scored) / len(scored), 4),

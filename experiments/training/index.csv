@@ -1,0 +1,102 @@
+id,kind,family,csv,rows,algorithm,seed,scorer
+gpu1__grpo_smoke,RL,"[""Wave 1""]",gpu1__grpo_smoke.csv,2,dapo / sparse,,Not recorded for training/dev evaluation
+gpu4__rl__crashed_oom__dapo_sparse,RL,"[""Wave 1""]",gpu4__rl__crashed_oom__dapo_sparse.csv,6,dapo / sparse,0 (recipe default),Not recorded for training/dev evaluation
+gpu4__rl__crashed_oom__drgrpo_shaped,RL,"[""Wave 1""]",gpu4__rl__crashed_oom__drgrpo_shaped.csv,9,drgrpo / shaped,0 (recipe default),Not recorded for training/dev evaluation
+gpu4__rl__crashed_oom__drgrpo_sparse,RL,"[""Wave 1""]",gpu4__rl__crashed_oom__drgrpo_sparse.csv,6,drgrpo / sparse,0 (recipe default),Not recorded for training/dev evaluation
+gpu4__rl__crashed_oom__gspo_sparse,RL,"[""Wave 1""]",gpu4__rl__crashed_oom__gspo_sparse.csv,11,gspo / sparse,0 (recipe default),Not recorded for training/dev evaluation
+gpu4__rl__dapo_sparse,RL,"[""Wave 1""]",gpu4__rl__dapo_sparse.csv,24,dapo / sparse,0 (recipe default),Not recorded for training/dev evaluation
+gpu4__rl__drgrpo_shaped,RL,"[""Wave 1""]",gpu4__rl__drgrpo_shaped.csv,24,drgrpo / shaped,0 (recipe default),Not recorded for training/dev evaluation
+gpu4__rl__drgrpo_sparse,RL,"[""Wave 1""]",gpu4__rl__drgrpo_sparse.csv,24,drgrpo / sparse,0 (recipe default),Not recorded for training/dev evaluation
+gpu4__rl__gspo_sparse,RL,"[""Wave 1""]",gpu4__rl__gspo_sparse.csv,23,gspo / sparse,0 (recipe default),Not recorded for training/dev evaluation
+mk_cA__rl6__c_physrl150,RL,"[""Physics""]",mk_cA__rl6__c_physrl150.csv,151,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_cB__rl6__c_q8b_rl,RL,"[""8B""]",mk_cB__rl6__c_q8b_rl.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_cC__rl6__c_novelty,RL,"[""Discovery""]",mk_cC__rl6__c_novelty.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_cD__rl6__c_multiturn,RL,"[""Additional experiments""]",mk_cD__rl6__c_multiturn.csv,81,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_disc2__rl6__disc2_multispec_v15,RL,"[""Discovery""]",mk_disc2__rl6__disc2_multispec_v15.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_disc3__rl6__disc3_ms_rl,RL,"[""Discovery""]",mk_disc3__rl6__disc3_ms_rl.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_final__rl4__r4_logdist_s0,RL,"[""Wave 4""]",mk_final__rl4__r4_logdist_s0.csv,101,drgrpo / logdist,0,Not recorded for training/dev evaluation
+mk_final__rl4__r4_logdist_s1,RL,"[""Wave 4""]",mk_final__rl4__r4_logdist_s1.csv,101,drgrpo / logdist,1,Not recorded for training/dev evaluation
+mk_final__rl4__r4_sparse_s0,RL,"[""Wave 4""]",mk_final__rl4__r4_sparse_s0.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_opd1__rl6__opd_anchored,RL,"[""On-policy distillation""]",mk_opd1__rl6__opd_anchored.csv,101,Teacher-anchored Dr.GRPO (simulator reward + KL); KL weight 0.1,0,Not recorded for training/dev evaluation
+mk_opd2__rl6__opd_pure,RL,"[""On-policy distillation""]",mk_opd2__rl6__opd_pure.csv,101,Pure OPD (KL only; no reward objective); KL weight 1.0,0,Not recorded for training/dev evaluation
+mk_rl3__rl3__w2_drgrpo_logdist,RL,"[""Wave 2"", ""Wave 3""]",mk_rl3__rl3__w2_drgrpo_logdist.csv,101,drgrpo / logdist,0,Not recorded for training/dev evaluation
+mk_rl3__rl3__w2_drgrpo_random,RL,"[""Wave 2"", ""Wave 3""]",mk_rl3__rl3__w2_drgrpo_random.csv,101,drgrpo / random,0,Not recorded for training/dev evaluation
+mk_rl3__rl3__w2_drgrpo_sparse,RL,"[""Wave 2"", ""Wave 3""]",mk_rl3__rl3__w2_drgrpo_sparse.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_rl3__rl3__w2_drgrpo_sparse_her,RL,"[""Wave 2"", ""Wave 3""]",mk_rl3__rl3__w2_drgrpo_sparse_her.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_seed_d14s1__rl6__s_disc_v14_s1,RL,"[""Seeds"", ""Discovery"", ""Wave 7""]",mk_seed_d14s1__rl6__s_disc_v14_s1.csv,101,drgrpo / sparse,1,Not recorded for training/dev evaluation
+mk_seed_d15s1__rl6__s_disc_v15_s1,RL,"[""Seeds"", ""Discovery"", ""Wave 7""]",mk_seed_d15s1__rl6__s_disc_v15_s1.csv,101,drgrpo / sparse,1,Not recorded for training/dev evaluation
+mk_seed_hv7s1__rl6__s_hv7rl_s1,RL,"[""Seeds"", ""Wave 7""]",mk_seed_hv7s1__rl6__s_hv7rl_s1.csv,101,drgrpo / sparse,1,Not recorded for training/dev evaluation
+mk_seed_hv7s2__rl6__s_hv7rl_s2,RL,"[""Seeds"", ""Wave 7""]",mk_seed_hv7s2__rl6__s_hv7rl_s2.csv,101,drgrpo / sparse,2,Not recorded for training/dev evaluation
+mk_seed_phs1__rl6__s_physrl_s1,RL,"[""Seeds"", ""Physics"", ""Wave 7""]",mk_seed_phs1__rl6__s_physrl_s1.csv,101,drgrpo / sparse,1,Not recorded for training/dev evaluation
+mk_sit4__rl6__scale_iters4,RL,"[""Scaling and midtraining""]",mk_sit4__rl6__scale_iters4.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_sk16__rl6__scale_k16,RL,"[""Scaling and midtraining""]",mk_sk16__rl6__scale_k16.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_sk4__rl6__scale_k4,RL,"[""Scaling and midtraining""]",mk_sk4__rl6__scale_k4.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_slong__rl6__scale_long300,RL,"[""Scaling and midtraining""]",mk_slong__rl6__scale_long300.csv,124,Dr.GRPO (J28 declaration) / sparse,one seed (J28 declaration); seed identifier unrecorded,Not recorded for training/dev evaluation
+mk_smid__rl6__scale_midtrain,RL,"[""Scaling and midtraining""]",mk_smid__rl6__scale_midtrain.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_sref__rl6__scale_refilter,RL,"[""Scaling and midtraining""]",mk_sref__rl6__scale_refilter.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_ssm__rl6__scale_1p7b,RL,"[""Scaling and midtraining""]",mk_ssm__rl6__scale_1p7b.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_tx3__rl6__w7_hv7_physrl,RL,"[""Physics"", ""Wave 7""]",mk_tx3__rl6__w7_hv7_physrl.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_w5A__rl5__w5_dapo_s0,RL,"[""Wave 5""]",mk_w5A__rl5__w5_dapo_s0.csv,101,dapo / sparse,0,Not recorded for training/dev evaluation
+mk_w5A__rl5__w5_dapo_s1,RL,"[""Wave 5""]",mk_w5A__rl5__w5_dapo_s1.csv,101,dapo / sparse,1,Not recorded for training/dev evaluation
+mk_w5A__rl5__w5_drgrpo_s1,RL,"[""Wave 5""]",mk_w5A__rl5__w5_drgrpo_s1.csv,101,drgrpo / sparse,1,Not recorded for training/dev evaluation
+mk_w5A__rl5__w5_gspo_s0,RL,"[""Wave 5""]",mk_w5A__rl5__w5_gspo_s0.csv,9,gspo / sparse,0,Not recorded for training/dev evaluation
+mk_w5B__rl5__w5_gspo_s1,RL,"[""Wave 5""]",mk_w5B__rl5__w5_gspo_s1.csv,101,gspo / sparse,1,Not recorded for training/dev evaluation
+mk_w5B__rl5__w5_multiturn_s0,RL,"[""Wave 5""]",mk_w5B__rl5__w5_multiturn_s0.csv,50,drgrpo / sparse,,Not recorded for training/dev evaluation
+mk_w5B__rl5__w5_passk_s0,RL,"[""Wave 5""]",mk_w5B__rl5__w5_passk_s0.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_w5B__rl5__w5_passk_s1,RL,"[""Wave 5""]",mk_w5B__rl5__w5_passk_s1.csv,101,drgrpo / sparse,1,Not recorded for training/dev evaluation
+mk_w6h7__rl6__w6_hv7_drgrpo,RL,"[""Wave 6""]",mk_w6h7__rl6__w6_hv7_drgrpo.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_w6h7b__rl6__w6_hv7_pool2_anneal,RL,"[""Wave 6""]",mk_w6h7b__rl6__w6_hv7_pool2_anneal.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_w6r1__rl6__w6_drgrpo_v14,RL,"[""Wave 6""]",mk_w6r1__rl6__w6_drgrpo_v14.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_w6r2__rl6__w6_anneal_v14,RL,"[""Wave 6""]",mk_w6r2__rl6__w6_anneal_v14.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_w7v14__rl6__w7_disc_v14,RL,"[""Discovery"", ""Wave 7""]",mk_w7v14__rl6__w7_disc_v14.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+mk_w7v15__rl6__w7_disc_v15,RL,"[""Discovery"", ""Wave 7""]",mk_w7v15__rl6__w7_disc_v15.csv,101,drgrpo / sparse,0,Not recorded for training/dev evaluation
+temper_phychip,RL,"[""Temper round 1""]",temper_phychip.csv,36,grpo,0,v13
+temper_phychip_v2__A,RL,"[""Temper round 2""]",temper_phychip_v2__A.csv,36,dr_grpo,0,v14
+temper_phychip_v2__B,RL,"[""Temper round 2""]",temper_phychip_v2__B.csv,36,dr_grpo,0,v14
+temper_phychip_v3__C,RL,"[""Temper round 3""]",temper_phychip_v3__C.csv,71,dr_grpo,0,v14
+temper_phychip_v3__D,RL,"[""Temper round 3""]",temper_phychip_v3__D.csv,71,dr_grpo,0,v14
+temper_phychip_v3__E,RL,"[""Temper round 3""]",temper_phychip_v3__E.csv,36,dr_grpo,0,v14
+temper_phychip_v4__D1,RL,"[""Temper round 4""]",temper_phychip_v4__D1.csv,36,dr_grpo,0,v14
+temper_phychip_v4__D2,RL,"[""Temper round 4""]",temper_phychip_v4__D2.csv,71,dr_grpo,1,v14
+temper_phychip_v4__F,RL,"[""Temper round 4""]",temper_phychip_v4__F.csv,36,dr_grpo,0,v14
+gpu1__logs__hv2_all_qwen3_4b,SFT,"[""Wave 2""]",gpu1__logs__hv2_all_qwen3_4b.csv,376,LoRA SFT,0,Not applicable to training loss
+gpu1__logs__hv3_loop_qwen3_4b,SFT,"[""Wave 3""]",gpu1__logs__hv3_loop_qwen3_4b.csv,34,LoRA SFT,0 (recipe default),Not applicable to training loss
+gpu1__logs__q3_4b_roots,SFT,"[""Early SFT / controls""]",gpu1__logs__q3_4b_roots.csv,18,LoRA SFT,0,Not applicable to training loss
+gpu1__logs__smol_roots,SFT,"[""Early SFT / controls""]",gpu1__logs__smol_roots.csv,18,LoRA SFT,0,Not applicable to training loss
+gpu1__logs__t_q35,SFT,"[""Early SFT / controls""]",gpu1__logs__t_q35.csv,3,LoRA SFT,0,Not applicable to training loss
+gpu4__logs__hv1_2k_qwen3_4b,SFT,"[""Wave 1""]",gpu4__logs__hv1_2k_qwen3_4b.csv,50,LoRA SFT,0,Not applicable to training loss
+gpu4__logs__hv1_loose_qwen3_4b,SFT,"[""Wave 1""]",gpu4__logs__hv1_loose_qwen3_4b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu4__logs__hv1_qwen3_0p6b,SFT,"[""Wave 1""]",gpu4__logs__hv1_qwen3_0p6b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu4__logs__hv1_qwen3_1p7b,SFT,"[""Wave 1""]",gpu4__logs__hv1_qwen3_1p7b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu4__logs__hv1_qwen3_4b,SFT,"[""Wave 1""]",gpu4__logs__hv1_qwen3_4b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu4__logs__hv1_qwen3_4b_oldhp,SFT,"[""Wave 1""]",gpu4__logs__hv1_qwen3_4b_oldhp.csv,111,LoRA SFT,0,Not applicable to training loss
+gpu4__logs__hv1_smollm3_3b,SFT,"[""Wave 1""]",gpu4__logs__hv1_smollm3_3b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu5__logs__hv1_lfm25_2p6b,SFT,"[""Wave 1""]",gpu5__logs__hv1_lfm25_2p6b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu5__logs__hv1_lfm3_1p7b,SFT,"[""Wave 1""]",gpu5__logs__hv1_lfm3_1p7b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu5__logs__hv1_qwen35_2b,SFT,"[""Wave 1""]",gpu5__logs__hv1_qwen35_2b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu5__logs__hv1_qwen35_4b,SFT,"[""Wave 1""]",gpu5__logs__hv1_qwen35_4b.csv,222,LoRA SFT,0,Not applicable to training loss
+gpu5__logs__hv4_qwen35_4b,SFT,"[""Wave 4""]",gpu5__logs__hv4_qwen35_4b.csv,273,LoRA SFT,0 (recipe default),Not applicable to training loss
+gpu5__logs__hv4_qwen3_1p7b,SFT,"[""Wave 4""]",gpu5__logs__hv4_qwen3_1p7b.csv,673,LoRA SFT,0,Not applicable to training loss
+gpu5__logs__hv4_qwen3_4b,SFT,"[""Wave 4""]",gpu5__logs__hv4_qwen3_4b.csv,428,LoRA SFT,0 (recipe default),Not applicable to training loss
+gpu5__logs__hv4_r128_qwen3_4b,SFT,"[""Wave 4""]",gpu5__logs__hv4_r128_qwen3_4b.csv,336,LoRA SFT,0 (recipe default),Not applicable to training loss
+gpu5__logs__hv4eq_qwen3_1p7b,SFT,"[""Wave 4""]",gpu5__logs__hv4eq_qwen3_1p7b.csv,0,LoRA SFT,0 (recipe default),Not applicable to training loss
+lc_sft__logs__hv3_loop_qwen3_4b,SFT,"[""Wave 3""]",lc_sft__logs__hv3_loop_qwen3_4b.csv,545,LoRA SFT,0,Not applicable to training loss
+lc_sft__logs__hv4_fwd_qwen3_1p7b,SFT,"[""Wave 4""]",lc_sft__logs__hv4_fwd_qwen3_1p7b.csv,898,LoRA SFT,0,Not applicable to training loss
+lc_sft__logs__hv4_qwen3_4b,SFT,"[""Wave 4""]",lc_sft__logs__hv4_qwen3_4b.csv,673,LoRA SFT,0,Not applicable to training loss
+lc_sft__logs__hv4eq_qwen3_1p7b,SFT,"[""Wave 4""]",lc_sft__logs__hv4eq_qwen3_1p7b.csv,482,LoRA SFT,0,Not applicable to training loss
+lc_sft__logs__onpolicy_sft_qwen3_4b,SFT,"[""Wave 3""]",lc_sft__logs__onpolicy_sft_qwen3_4b.csv,58,LoRA SFT,0,Not applicable to training loss
+mk_cB__logs__hv7_qwen3_8b,SFT,"[""8B"", ""Wave 7""]",mk_cB__logs__hv7_qwen3_8b.csv,438,LoRA SFT,0,Not applicable to training loss
+mk_disc3__logs__hv7ms_qwen3_4b,SFT,"[""Discovery"", ""Wave 7""]",mk_disc3__logs__hv7ms_qwen3_4b.csv,455,LoRA SFT,0,Not applicable to training loss
+mk_final__logs__hv6eq_qwen3_4b,SFT,"[""Wave 6""]",mk_final__logs__hv6eq_qwen3_4b.csv,713,LoRA SFT,0,Not applicable to training loss
+mk_hv5__logs__hv5eq_qwen3_1p7b,SFT,"[""Wave 5""]",mk_hv5__logs__hv5eq_qwen3_1p7b.csv,370,LoRA SFT,0,Not applicable to training loss
+mk_hv5__logs__hv5eq_qwen3_4b,SFT,"[""Wave 5""]",mk_hv5__logs__hv5eq_qwen3_4b.csv,370,LoRA SFT,0,Not applicable to training loss
+mk_rep__logs__hv7rep_qwen3_4b,SFT,"[""Wave 7""]",mk_rep__logs__hv7rep_qwen3_4b.csv,451,LoRA SFT,0,Not applicable to training loss
+mk_seed_abls1__logs__hv5_base_s1,SFT,"[""Seeds"", ""Wave 5""]",mk_seed_abls1__logs__hv5_base_s1.csv,394,LoRA SFT,1,Not applicable to training loss
+mk_seed_abls1__logs__hv5eq_s1,SFT,"[""Seeds"", ""Wave 5""]",mk_seed_abls1__logs__hv5eq_s1.csv,370,LoRA SFT,1,Not applicable to training loss
+mk_smid__logs__mid_hv7,SFT,"[""Scaling and midtraining"", ""Wave 7""]",mk_smid__logs__mid_hv7.csv,438,LoRA SFT,0,Not applicable to training loss
+mk_smid__logs__mid_phys,SFT,"[""Scaling and midtraining"", ""Physics"", ""Early SFT / controls""]",mk_smid__logs__mid_phys.csv,30,LoRA SFT,0,Not applicable to training loss
+mk_ssm__logs__hv7_qwen3_1p7b,SFT,"[""Scaling and midtraining"", ""Wave 7""]",mk_ssm__logs__hv7_qwen3_1p7b.csv,438,LoRA SFT,0,Not applicable to training loss
+mk_tx2__logs__hv7phys_qwen3_4b,SFT,"[""Physics"", ""Wave 7""]",mk_tx2__logs__hv7phys_qwen3_4b.csv,502,LoRA SFT,0,Not applicable to training loss
+mk_w5B__logs__hv5_qwen3_4b,SFT,"[""Wave 5""]",mk_w5B__logs__hv5_qwen3_4b.csv,197,LoRA SFT,0 (recipe default),Not applicable to training loss
+mk_w6h7__logs__hv7_qwen3_4b,SFT,"[""Wave 7""]",mk_w6h7__logs__hv7_qwen3_4b.csv,438,LoRA SFT,0,Not applicable to training loss
+mk_w6h7b__logs__hv7_qwen3_4b,SFT,"[""Wave 7""]",mk_w6h7b__logs__hv7_qwen3_4b.csv,438,LoRA SFT,0,Not applicable to training loss

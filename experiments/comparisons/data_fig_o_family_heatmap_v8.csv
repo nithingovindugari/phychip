@@ -1,0 +1,323 @@
+split,model,family,passed,n,rate,scorer
+Familiar-200,"Baseline SFT
+hindsight-sft",bandgap,0,3,0.0,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",boost,1,2,0.5,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",bridge-ina,2,10,0.2,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",buck,6,6,1.0,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",buffer,2,11,0.18181818181818182,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",cs-stage,5,7,0.7142857142857143,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",current-mirror,2,6,0.3333333333333333,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",current-sense,4,13,0.3076923076923077,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",diff-amp,1,3,0.3333333333333333,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",diff-pair,3,7,0.42857142857142855,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",differentiator,7,16,0.4375,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",gain-trim,5,8,0.625,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",h-bridge,12,28,0.42857142857142855,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",ina,4,10,0.4,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",integrator,8,11,0.7272727272727273,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",inv-amp,5,6,0.8333333333333334,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",ldo,3,12,0.25,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",level-shift,0,2,0.0,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",noninv-amp,5,5,1.0,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",sallen-key,3,8,0.375,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",schmitt,3,8,0.375,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",summing-amp,5,5,1.0,v15
+Familiar-200,"Baseline SFT
+hindsight-sft",tia,7,13,0.5384615384615384,v15
+Familiar-200,"Best SFT
+eq-sft s1",bandgap,3,3,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",boost,2,2,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",bridge-ina,9,10,0.9,v15
+Familiar-200,"Best SFT
+eq-sft s1",buck,2,6,0.3333333333333333,v15
+Familiar-200,"Best SFT
+eq-sft s1",buffer,6,11,0.5454545454545454,v15
+Familiar-200,"Best SFT
+eq-sft s1",cs-stage,7,7,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",current-mirror,4,6,0.6666666666666666,v15
+Familiar-200,"Best SFT
+eq-sft s1",current-sense,0,13,0.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",diff-amp,2,3,0.6666666666666666,v15
+Familiar-200,"Best SFT
+eq-sft s1",diff-pair,2,7,0.2857142857142857,v15
+Familiar-200,"Best SFT
+eq-sft s1",differentiator,16,16,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",gain-trim,8,8,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",h-bridge,22,28,0.7857142857142857,v15
+Familiar-200,"Best SFT
+eq-sft s1",ina,10,10,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",integrator,11,11,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",inv-amp,6,6,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",ldo,6,12,0.5,v15
+Familiar-200,"Best SFT
+eq-sft s1",level-shift,0,2,0.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",noninv-amp,5,5,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",sallen-key,8,8,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",schmitt,4,8,0.5,v15
+Familiar-200,"Best SFT
+eq-sft s1",summing-amp,5,5,1.0,v15
+Familiar-200,"Best SFT
+eq-sft s1",tia,11,13,0.8461538461538461,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",bandgap,3,3,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",boost,1,2,0.5,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",bridge-ina,10,10,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",buck,5,6,0.8333333333333334,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",buffer,11,11,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",cs-stage,7,7,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",current-mirror,6,6,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",current-sense,13,13,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",diff-amp,2,3,0.6666666666666666,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",diff-pair,3,7,0.42857142857142855,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",differentiator,16,16,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",gain-trim,8,8,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",h-bridge,27,28,0.9642857142857143,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",ina,10,10,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",integrator,11,11,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",inv-amp,5,6,0.8333333333333334,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",ldo,6,12,0.5,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",level-shift,0,2,0.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",noninv-amp,5,5,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",sallen-key,8,8,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",schmitt,5,8,0.625,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",summing-amp,5,5,1.0,v15
+Familiar-200,"Best RL
+distill-sft s0, step 75",tia,12,13,0.9230769230769231,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",bandgap,0,2,0.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",boost,0,1,0.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",bridge-ina,0,5,0.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",buck,3,3,1.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",buffer,0,6,0.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",cs-stage,2,4,0.5,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",current-mirror,0,3,0.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",current-sense,3,6,0.5,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",diff-amp,1,2,0.5,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",diff-pair,1,4,0.25,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",differentiator,3,8,0.375,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",gain-trim,3,4,0.75,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",h-bridge,7,14,0.5,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",ina,2,5,0.4,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",integrator,5,6,0.8333333333333334,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",inv-amp,3,3,1.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",ldo,2,6,0.3333333333333333,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",level-shift,0,1,0.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",noninv-amp,2,2,1.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",sallen-key,0,4,0.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",schmitt,1,4,0.25,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",summing-amp,2,2,1.0,v15
+Familiar-100,"Baseline SFT
+hindsight-sft",tia,3,5,0.6,v15
+Familiar-100,"Best SFT
+eq-sft s1",bandgap,2,2,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",boost,1,1,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",bridge-ina,4,5,0.8,v15
+Familiar-100,"Best SFT
+eq-sft s1",buck,1,3,0.3333333333333333,v15
+Familiar-100,"Best SFT
+eq-sft s1",buffer,3,6,0.5,v15
+Familiar-100,"Best SFT
+eq-sft s1",cs-stage,4,4,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",current-mirror,2,3,0.6666666666666666,v15
+Familiar-100,"Best SFT
+eq-sft s1",current-sense,0,6,0.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",diff-amp,1,2,0.5,v15
+Familiar-100,"Best SFT
+eq-sft s1",diff-pair,1,4,0.25,v15
+Familiar-100,"Best SFT
+eq-sft s1",differentiator,8,8,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",gain-trim,4,4,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",h-bridge,11,14,0.7857142857142857,v15
+Familiar-100,"Best SFT
+eq-sft s1",ina,5,5,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",integrator,6,6,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",inv-amp,3,3,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",ldo,3,6,0.5,v15
+Familiar-100,"Best SFT
+eq-sft s1",level-shift,0,1,0.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",noninv-amp,2,2,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",sallen-key,4,4,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",schmitt,2,4,0.5,v15
+Familiar-100,"Best SFT
+eq-sft s1",summing-amp,2,2,1.0,v15
+Familiar-100,"Best SFT
+eq-sft s1",tia,5,5,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",bandgap,2,2,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",boost,0,1,0.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",bridge-ina,5,5,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",buck,2,3,0.6666666666666666,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",buffer,6,6,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",cs-stage,4,4,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",current-mirror,3,3,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",current-sense,6,6,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",diff-amp,1,2,0.5,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",diff-pair,1,4,0.25,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",differentiator,8,8,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",gain-trim,4,4,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",h-bridge,14,14,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",ina,5,5,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",integrator,6,6,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",inv-amp,3,3,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",ldo,3,6,0.5,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",level-shift,0,1,0.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",noninv-amp,2,2,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",sallen-key,4,4,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",schmitt,3,4,0.75,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",summing-amp,2,2,1.0,v15
+Familiar-100,"Best RL
+distill-sft s0, step 75",tia,5,5,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",bandgap,1,2,0.5,v15
+Familiar-100,"Frontier A
+zero-shot",boost,0,1,0.0,v15
+Familiar-100,"Frontier A
+zero-shot",bridge-ina,2,5,0.4,v15
+Familiar-100,"Frontier A
+zero-shot",buck,3,3,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",buffer,6,6,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",cs-stage,4,4,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",current-mirror,0,3,0.0,v15
+Familiar-100,"Frontier A
+zero-shot",current-sense,6,6,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",diff-amp,2,2,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",diff-pair,4,4,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",differentiator,8,8,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",gain-trim,4,4,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",h-bridge,14,14,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",ina,5,5,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",integrator,6,6,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",inv-amp,1,3,0.3333333333333333,v15
+Familiar-100,"Frontier A
+zero-shot",ldo,4,6,0.6666666666666666,v15
+Familiar-100,"Frontier A
+zero-shot",level-shift,1,1,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",noninv-amp,2,2,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",sallen-key,0,4,0.0,v15
+Familiar-100,"Frontier A
+zero-shot",schmitt,4,4,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",summing-amp,2,2,1.0,v15
+Familiar-100,"Frontier A
+zero-shot",tia,4,5,0.8,v15

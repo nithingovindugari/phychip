@@ -1,0 +1,120 @@
+{
+  "isolation_violations": {
+    "opus": 0,
+    "sol": 0,
+    "carbon": 0
+  },
+  "judges": {
+    "opus": {
+      "all_veto_157_genuine": {
+        "n": 157,
+        "obs_pos": 157,
+        "obs_rate": 1.0,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          1.0,
+          1.0
+        ]
+      },
+      "all_veto_157_conforming": {
+        "n": 157,
+        "obs_pos": 157,
+        "obs_rate": 1.0,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          1.0,
+          1.0
+        ]
+      },
+      "nonself_veto_conforming": {
+        "n": 142,
+        "obs_pos": 142,
+        "obs_rate": 1.0,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          1.0,
+          1.0
+        ]
+      },
+      "nonself_dev_n": 49,
+      "nonself_fam_n": 93
+    },
+    "sol": {
+      "all_veto_157_genuine": {
+        "n": 157,
+        "obs_pos": 157,
+        "obs_rate": 1.0,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          1.0,
+          1.0
+        ]
+      },
+      "all_veto_157_conforming": {
+        "n": 157,
+        "obs_pos": 150,
+        "obs_rate": 0.9554,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          0.9311,
+          1.0
+        ]
+      },
+      "nonself_veto_conforming": {
+        "n": 107,
+        "obs_pos": 102,
+        "obs_rate": 0.9533,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          0.9252,
+          1.0
+        ]
+      },
+      "nonself_dev_n": 52,
+      "nonself_fam_n": 55
+    },
+    "carbon": {
+      "all_veto_157_genuine": {
+        "n": 157,
+        "obs_pos": 157,
+        "obs_rate": 1.0,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          1.0,
+          1.0
+        ]
+      },
+      "all_veto_157_conforming": {
+        "n": 157,
+        "obs_pos": 157,
+        "obs_rate": 1.0,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          1.0,
+          1.0
+        ]
+      },
+      "nonself_veto_conforming": {
+        "n": 157,
+        "obs_pos": 157,
+        "obs_rate": 1.0,
+        "rg_point": 1.0,
+        "rg_boot95": [
+          1.0,
+          1.0
+        ]
+      },
+      "nonself_dev_n": 64,
+      "nonself_fam_n": 93
+    }
+  },
+  "ensemble_3judge": {
+    "planted_bad_sens": "37/40 (0.925)",
+    "planted_good_spec": "36/37 (0.973)",
+    "planted_total_acc": "73/77 (0.9481)",
+    "veto_157_majority_genuine": "157/157",
+    "veto_157_unanimous_genuine": "157/157",
+    "veto_157_majority_conforming": "157/157",
+    "veto_157_unanimous_conforming": "150/157"
+  }
+}
